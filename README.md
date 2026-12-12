@@ -71,7 +71,7 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 
 | 🔨 Building | 📚 Learning | 🌱 Exploring | 💼 Looking for |
 | :--- | :--- | :--- | :--- |
-| Scaling **Mr.Road** across Egypt's transit network | Go and Rust for backend services | **DeepStream**: AI inference on live streams | Senior Software Engineer / Senior Flutter roles |
+| Scaling **Mr.Road** across Egypt's transit network | Go and Rust for backend services | On-device AI and local LLMs with Ollama | Senior Software Engineer / Senior Flutter roles |
 | **Xtmarts** marketplace | Kafka and Kubernetes in practice | **Halal OS**: privacy-first Linux with on-device AI | Remote worldwide or relocation in Europe |
 
 ---
@@ -198,32 +198,10 @@ flowchart LR
 
 <table>
 <tr>
-<td width="90" align="center"><img src="https://skillicons.dev/icons?i=go,rust&perline=2" width="80" alt="DeepStream" /></td>
+<td width="90" align="center"><img src="https://halalosdemo.vercel.app/favicon.svg" width="72" height="72" alt="Halal OS" /></td>
 <td>
 
-#### 2. DeepStream — Open-Source AI Inference Platform
-<img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Sep_2025-Present-555?style=flat-square" />
-
-</td>
-</tr>
-</table>
-
-> **Stack:** Go, Rust, Python, Kafka, Redis, PostgreSQL, ClickHouse, Docker, Kubernetes, Terraform, Flutter, React
-
-- Designed a low-latency, fault-tolerant platform for AI inference on live video and audio streams.
-- Designed Kafka and Redis Streams ingestion behind Go gateways with rate limiting, circuit breakers and failover.
-- Implemented a Rust inference runtime with dynamic batching and GPU-to-CPU fallback; built Flutter SDKs and React dashboards.
-
-<a href="https://github.com/ahmedfawzyjr/Deep-Stream"><img src="https://img.shields.io/badge/GitHub-Deep--Stream-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
----
-
-<table>
-<tr>
-<td width="90" align="center"><img src="https://skillicons.dev/icons?i=linux,rust&perline=2" width="80" alt="Halal OS" /></td>
-<td>
-
-#### 3. Halal OS — Privacy-First Linux OS *(in development)*
+#### 2. Halal OS — Privacy-First Linux OS *(in development)*
 <img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Jun_2026-Present-555?style=flat-square" />
 
 </td>
@@ -245,7 +223,7 @@ flowchart LR
 <td width="90" align="center"><img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRZBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="72" height="72" alt="xt" /></td>
 <td>
 
-#### 4. Xtmarts — E-Commerce & Delivery Platform
+#### 3. Xtmarts — E-Commerce & Delivery Platform
 <img src="https://img.shields.io/badge/Jun_2025-Present-555?style=flat-square" />
 
 </td>
@@ -263,10 +241,10 @@ flowchart LR
 
 <table>
 <tr>
-<td width="90" align="center"><img src="https://skillicons.dev/icons?i=flutter&perline=1" width="64" alt="iLearn" /></td>
+<td width="90" align="center"><img src="https://ilearnapp.vercel.app/favicon.png" width="84" alt="iLearn" /></td>
 <td>
 
-#### 5. iLearn — Graduation Project (Grade A)
+#### 4. iLearn — Graduation Project (Grade A)
 Flutter and VR learning platform with full REST API integration, awarded **Grade A** at Future Academy. &nbsp; <a href="https://ilearnapp.vercel.app/"><img src="https://img.shields.io/badge/Live-ilearnapp-00D9FF?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
 
 </td>
@@ -297,7 +275,7 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 | <img src="https://play-lh.googleusercontent.com/82FZ56wyqRH9a6haTpHXvZD2zfW2tCBzUIApoPnknoW4ClEyyongE054rBerwMnVXmKnqqcQEffu-SD1YRmT4bk=s96" width="44" height="44" alt="inflato" /> | **Inflato** | Inflation and purchasing-power calculator for 150+ countries. | <a href="https://play.google.com/store/apps/details?id=com.inflato.app"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://inflatoapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 | <img src="https://play-lh.googleusercontent.com/sy-F86knoaPVi_n90gGBFqmePXS1168Rqwc9FIe_VvbT_bs4ETMn8pRg_h3Xm8QYGviHkrzayMMbsgBCHC9sIQQ=s96" width="44" height="44" alt="taqawim" /> | **Taqawim** | Hijri and Gregorian calendar converter. | <a href="https://play.google.com/store/apps/details?id=com.taqawimapp"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://taqawim.vercel.app/en"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 | <img src="https://play-lh.googleusercontent.com/buqXEbewg0RWsLUmXK2P3cudE3TNcmV_nLiS4HD-8MxGslqcvFq2nFxNjLb5T-bck0eswkyH4z1ZghBGtNc-tA=s96" width="44" height="44" alt="mosl" /> | **Moslsleeko** | Arabic audio drama and radio streaming with offline caching. | <a href="https://play.google.com/store/apps/details?id=com.moslsleeko"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://moslsleeko.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
-| &nbsp; | **📅 Hayatk** | 4,160-week life calendar with habit tracking and journaling. | <a href="https://hayatk.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://hayatk.vercel.app/icon.svg" width="44" height="44" alt="Hayatk" /> | **Hayatk** | 4,160-week life calendar with habit tracking and journaling. | <a href="https://hayatk.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 
 #### 🔐 Systems & Tools
 | | App | What it does | Get it |
@@ -305,14 +283,14 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 | <img src="https://play-lh.googleusercontent.com/oamZfgVBnkRpG5xtphmPjrqcLSgYjOK7avGOn5fJ4tFWvVzfySexSFOLASikoXtO3rLf6aUy7R1Hx7VUa5Au=s96" width="44" height="44" alt="echo" /> | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | <a href="https://play.google.com/store/apps/details?id=com.echo.connect.offline"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> |
 | <img src="https://play-lh.googleusercontent.com/5GSQ9o0OVN-uXX0e0JIECLUrL4dinn0VPq9sg-6vsiueM95McJ7UrckvZcWf3wQe3yfkdbOPSh3olmtotoDw=s96" width="44" height="44" alt="player" /> | **Halal Player** | Media player with on-device AI content filtering. | <a href="https://play.google.com/store/apps/details?id=com.halalplayer"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> |
 | <img src="https://play-lh.googleusercontent.com/KDUALvX08i9wrHudINSEUUxveUPOD_wV-kZoJlA1VlYPNjCgW0ILiyKCUhDiQECiUnGArbBV6YNBFg--v3nztZs=s96" width="44" height="44" alt="dotdash" /> | **Dot Dash** | Morse code trainer with real-time feedback. | <a href="https://play.google.com/store/apps/details?id=com.dotdash"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://dotdashapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
-| &nbsp; | **🤝 SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | <a href="https://sadahmadah.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://img.shields.io/badge/Sadah-Madah-00E599?style=for-the-badge&labelColor=0D1117" alt="SadahMadah" /> | **SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | <a href="https://sadahmadah.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 
 #### 🎮 Games
 | | App | What it does | Get it |
 | :-: | :--- | :--- | :--- |
 | <img src="https://play-lh.googleusercontent.com/3gg2TqRF8mJKJPwc7BIIkuiCaU1Ku6JpWel8a_fMBC6vLVlYLXUKxK5k0ERjNJqL_i6IY4vDUvcT0nmIQbClIzI=s96" width="44" height="44" alt="giga" /> | **Giga Man** | Retro 2D platformer with custom physics and boss fights. | <a href="https://play.google.com/store/apps/details?id=com.gigaman"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://gigaman.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 | <img src="https://play-lh.googleusercontent.com/RBM508WUdkG2yf_w_GbfVqcBKx5UrdWijBvqVSOQ8LgspEPK0hXw4VGo34Z0o0TK24JUWldn6GyryLck4zbfEw=s96" width="44" height="44" alt="neon" /> | **Neon Runner** | Cyberpunk endless runner with procedural obstacles. | <a href="https://play.google.com/store/apps/details?id=com.neonrunner.game.official"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://playnoenrunner.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
-| &nbsp; | **🏎️ Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | <a href="https://cairorush.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://cairorush.vercel.app/logo.svg" width="44" height="44" alt="Cairo Rush" /> | **Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | <a href="https://cairorush.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 
 <br />
 
@@ -365,7 +343,6 @@ timeline
     2024 : Co-Founder and CTO, Mr.Road
          : Shell Intilaaqah Award
     2025 : Xtmarts marketplace
-         : DeepStream
     2026 : Halal OS
          : IBM AI Engineering and DevOps certificates
 ```
@@ -466,6 +443,7 @@ A differentiator in my engineering approach is first-hand experience running ent
 
 ---
 
+<!--
 ### 🎬 Dev Life in Memes & GIFs
 
 <div align="center">
@@ -485,6 +463,8 @@ A differentiator in my engineering approach is first-hand experience running ent
 
 ---
 
+-->
+
 ### ♟️ Beyond Code
 
 | ♟️ Chess | 🧊 Rubik's Cube | 🦢 Origami | 📻 Morse Code |
@@ -503,6 +483,14 @@ A differentiator in my engineering approach is first-hand experience running ent
 
 ---
 
+### 🎧 Listening To
+
+<p align="center">
+  <a href="https://open.spotify.com/user/31dmuhhdmk7j4fu2sc6hykynivhe"><img src="https://img.shields.io/badge/Spotify-Follow_me_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0D1117" alt="Spotify" /></a>
+</p>
+
+---
+
 ### 📬 Connect & Collaborate
 
 I'm open to **Senior Software Engineer, Senior Flutter / Mobile and real-time systems roles**, remote worldwide or with relocation in Europe.
@@ -517,6 +505,7 @@ I'm open to **Senior Software Engineer, Senior Flutter / Mobile and real-time sy
   <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://img.shields.io/badge/LeetCode-ahmedfawzyjr-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
   <a href="https://www.hackerrank.com/ahmedfawzyjr"><img src="https://img.shields.io/badge/HackerRank-ahmedfawzyjr-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0D1117" alt="HackerRank" /></a>
   <a href="https://www.credly.com/users/ahmadfawzyjr"><img src="https://img.shields.io/badge/Credly-ahmadfawzyjr-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0D1117" alt="Credly" /></a>
+  <a href="https://open.spotify.com/user/31dmuhhdmk7j4fu2sc6hykynivhe"><img src="https://img.shields.io/badge/Spotify-Playlists-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0D1117" alt="Spotify" /></a>
   <a href="https://www.chess.com/member/ahmedfawzyjr"><img src="https://img.shields.io/badge/Chess.com-ahmedfawzyjr-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white&labelColor=0D1117" alt="Chess.com" /></a>
   <br /><br />
 </div>
