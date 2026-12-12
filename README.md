@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Branding -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=190&section=header&text=AHMED%20FAWZY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Ahmed Fawzy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=230&section=header&text=Ahmed%20Fawzy&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Software%20Engineer%20-%20Flutter%20and%20Real-Time%20Systems&descSize=20&descAlignY=58" width="100%" alt="Ahmed Fawzy" />
 
   <a href="https://github.com/ahmedfawzyjr">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer+%C2%B7+Flutter+%26+Real-Time+Systems;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play;Mr.Road%3A+0+%E2%86%92+Launch+in+9+Months+(4.8%E2%98%85+on+Google+Play);Top+750+on+LeetCode+%C2%B7+2%2C730+Solved" alt="Typing SVG" />
@@ -282,24 +282,37 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 
 <br />
 
-| | App | What it does | Links |
+#### 🚀 Production Platforms
+| | App | What it does | Get it |
 | :-: | :--- | :--- | :--- |
-| <img src="https://play-lh.googleusercontent.com/GD4tFvIvuXEhS1UQlNXaNBHObQHY4LVCg6lptzQFlAdRUcQjX1Uh54mgeDiwCv3Exy7KXDONe21Yzs-SDrcTFw=s96" width="40" height="40" alt="mrroad" /> | **Mr.Road** | Multimodal transit planner for Egypt. | [Web](https://mrroadapp.com) · [iOS](https://apps.apple.com/us/app/mr-road/id6740568833) · [Android](https://play.google.com/store/apps/details?id=com.mr_road_app_v3) |
-| <img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRZBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="40" height="40" alt="xt" /> | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | [iOS](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Android](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) |
-| <img src="https://play-lh.googleusercontent.com/TMehS4wDhRxXPtk8sP31mjaouE5nOnhmTskaAp53N6UXsomqLnnUN9n0Cgvprr03K6OprUTs4SNBgmi_i83l6Q=s96" width="40" height="40" alt="khawatm" /> | **Khawatm** | AR ring try-on with camera-based finger sizing. | [Web](https://khawatm.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.khawatm) |
-| <img src="https://play-lh.googleusercontent.com/oamZfgVBnkRpG5xtphmPjrqcLSgYjOK7avGOn5fJ4tFWvVzfySexSFOLASikoXtO3rLf6aUy7R1Hx7VUa5Au=s96" width="40" height="40" alt="echo" /> | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | [Android](https://play.google.com/store/apps/details?id=com.echo.connect.offline) |
-| <img src="https://play-lh.googleusercontent.com/5GSQ9o0OVN-uXX0e0JIECLUrL4dinn0VPq9sg-6vsiueM95McJ7UrckvZcWf3wQe3yfkdbOPSh3olmtotoDw=s96" width="40" height="40" alt="player" /> | **Halal Player** | Media player with on-device AI content filtering. | [Android](https://play.google.com/store/apps/details?id=com.halalplayer) |
-| <img src="https://play-lh.googleusercontent.com/gVfbGmiUU5TIrr471YkyUwiooxmyPQICG4CDk9aHZD_8pO2oNkICsaMPqhgTzrIzzQFydd3YtiO9LF8gPH-x=s96" width="40" height="40" alt="shaheber" /> | **Shaheber** | Pet adoption and vet care marketplace in Egypt. | [Web](https://shaheber.com/) · [Android](https://play.google.com/store/apps/details?id=com.shaheber) |
-| <img src="https://play-lh.googleusercontent.com/Hlv-zjXfF9m3wgP48W6pO8Rz9TRwsC3WUwtLKnH5qZU-l-JvmxPjdj0KUy_vAgp5Lno1OkZ7VSCXSafZ7Sn_QA=s96" width="40" height="40" alt="maskan" /> | **Maskan** | Shared-living app: bill splitting, InstaPay tracking, chores. | [Web](https://maskanapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.maskanapp) |
-| <img src="https://play-lh.googleusercontent.com/82FZ56wyqRH9a6haTpHXvZD2zfW2tCBzUIApoPnknoW4ClEyyongE054rBerwMnVXmKnqqcQEffu-SD1YRmT4bk=s96" width="40" height="40" alt="inflato" /> | **Inflato** | Inflation and purchasing-power calculator for 150+ countries. | [Web](https://inflatoapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.inflato.app) |
-| <img src="https://play-lh.googleusercontent.com/sy-F86knoaPVi_n90gGBFqmePXS1168Rqwc9FIe_VvbT_bs4ETMn8pRg_h3Xm8QYGviHkrzayMMbsgBCHC9sIQQ=s96" width="40" height="40" alt="taqawim" /> | **Taqawim** | Hijri and Gregorian calendar converter. | [Web](https://taqawim.vercel.app/en) · [Android](https://play.google.com/store/apps/details?id=com.taqawimapp) |
-| <img src="https://play-lh.googleusercontent.com/buqXEbewg0RWsLUmXK2P3cudE3TNcmV_nLiS4HD-8MxGslqcvFq2nFxNjLb5T-bck0eswkyH4z1ZghBGtNc-tA=s96" width="40" height="40" alt="mosl" /> | **Moslsleeko** | Arabic audio drama and radio streaming with offline caching. | [Web](https://moslsleeko.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.moslsleeko) |
-| <img src="https://play-lh.googleusercontent.com/KDUALvX08i9wrHudINSEUUxveUPOD_wV-kZoJlA1VlYPNjCgW0ILiyKCUhDiQECiUnGArbBV6YNBFg--v3nztZs=s96" width="40" height="40" alt="dotdash" /> | **Dot Dash** | Morse code trainer with real-time feedback. | [Web](https://dotdashapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.dotdash) |
-| <img src="https://play-lh.googleusercontent.com/3gg2TqRF8mJKJPwc7BIIkuiCaU1Ku6JpWel8a_fMBC6vLVlYLXUKxK5k0ERjNJqL_i6IY4vDUvcT0nmIQbClIzI=s96" width="40" height="40" alt="giga" /> | **Giga Man** | Retro 2D platformer with custom physics and boss fights. | [Web](https://gigaman.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.gigaman) |
-| <img src="https://play-lh.googleusercontent.com/RBM508WUdkG2yf_w_GbfVqcBKx5UrdWijBvqVSOQ8LgspEPK0hXw4VGo34Z0o0TK24JUWldn6GyryLck4zbfEw=s96" width="40" height="40" alt="neon" /> | **Neon Runner** | Cyberpunk endless runner with procedural obstacles. | [Web](https://playnoenrunner.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.neonrunner.game.official) |
-|  | **🏎️ Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | [Web](https://cairorush.vercel.app/) |
-|  | **📅 Hayatk** | 4,160-week life calendar with habit tracking and journaling. | [Web](https://hayatk.vercel.app/) |
-|  | **🤝 SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | [Web](https://sadahmadah.vercel.app/) |
+| <img src="https://play-lh.googleusercontent.com/GD4tFvIvuXEhS1UQlNXaNBHObQHY4LVCg6lptzQFlAdRUcQjX1Uh54mgeDiwCv3Exy7KXDONe21Yzs-SDrcTFw=s96" width="44" height="44" alt="mrroad" /> | **Mr.Road** | Multimodal transit planner for Egypt. 4.8★ on Google Play. | <a href="https://apps.apple.com/us/app/mr-road/id6740568833"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App_Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.mr_road_app_v3"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://mrroadapp.com"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRZBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="44" height="44" alt="xt" /> | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | <a href="https://apps.apple.com/eg/app/xtmarts/id6743351059"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App_Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> |
+
+#### 📱 Consumer Apps
+| | App | What it does | Get it |
+| :-: | :--- | :--- | :--- |
+| <img src="https://play-lh.googleusercontent.com/gVfbGmiUU5TIrr471YkyUwiooxmyPQICG4CDk9aHZD_8pO2oNkICsaMPqhgTzrIzzQFydd3YtiO9LF8gPH-x=s96" width="44" height="44" alt="shaheber" /> | **Shaheber** | Pet adoption and vet care marketplace in Egypt. | <a href="https://play.google.com/store/apps/details?id=com.shaheber"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://shaheber.com/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/Hlv-zjXfF9m3wgP48W6pO8Rz9TRwsC3WUwtLKnH5qZU-l-JvmxPjdj0KUy_vAgp5Lno1OkZ7VSCXSafZ7Sn_QA=s96" width="44" height="44" alt="maskan" /> | **Maskan** | Shared-living app: bill splitting, InstaPay tracking, chores. | <a href="https://play.google.com/store/apps/details?id=com.maskanapp"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://maskanapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/TMehS4wDhRxXPtk8sP31mjaouE5nOnhmTskaAp53N6UXsomqLnnUN9n0Cgvprr03K6OprUTs4SNBgmi_i83l6Q=s96" width="44" height="44" alt="khawatm" /> | **Khawatm** | AR ring try-on with camera-based finger sizing. | <a href="https://play.google.com/store/apps/details?id=com.khawatm"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://khawatm.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/82FZ56wyqRH9a6haTpHXvZD2zfW2tCBzUIApoPnknoW4ClEyyongE054rBerwMnVXmKnqqcQEffu-SD1YRmT4bk=s96" width="44" height="44" alt="inflato" /> | **Inflato** | Inflation and purchasing-power calculator for 150+ countries. | <a href="https://play.google.com/store/apps/details?id=com.inflato.app"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://inflatoapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/sy-F86knoaPVi_n90gGBFqmePXS1168Rqwc9FIe_VvbT_bs4ETMn8pRg_h3Xm8QYGviHkrzayMMbsgBCHC9sIQQ=s96" width="44" height="44" alt="taqawim" /> | **Taqawim** | Hijri and Gregorian calendar converter. | <a href="https://play.google.com/store/apps/details?id=com.taqawimapp"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://taqawim.vercel.app/en"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/buqXEbewg0RWsLUmXK2P3cudE3TNcmV_nLiS4HD-8MxGslqcvFq2nFxNjLb5T-bck0eswkyH4z1ZghBGtNc-tA=s96" width="44" height="44" alt="mosl" /> | **Moslsleeko** | Arabic audio drama and radio streaming with offline caching. | <a href="https://play.google.com/store/apps/details?id=com.moslsleeko"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://moslsleeko.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| &nbsp; | **📅 Hayatk** | 4,160-week life calendar with habit tracking and journaling. | <a href="https://hayatk.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+
+#### 🔐 Systems & Tools
+| | App | What it does | Get it |
+| :-: | :--- | :--- | :--- |
+| <img src="https://play-lh.googleusercontent.com/oamZfgVBnkRpG5xtphmPjrqcLSgYjOK7avGOn5fJ4tFWvVzfySexSFOLASikoXtO3rLf6aUy7R1Hx7VUa5Au=s96" width="44" height="44" alt="echo" /> | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | <a href="https://play.google.com/store/apps/details?id=com.echo.connect.offline"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> |
+| <img src="https://play-lh.googleusercontent.com/5GSQ9o0OVN-uXX0e0JIECLUrL4dinn0VPq9sg-6vsiueM95McJ7UrckvZcWf3wQe3yfkdbOPSh3olmtotoDw=s96" width="44" height="44" alt="player" /> | **Halal Player** | Media player with on-device AI content filtering. | <a href="https://play.google.com/store/apps/details?id=com.halalplayer"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> |
+| <img src="https://play-lh.googleusercontent.com/KDUALvX08i9wrHudINSEUUxveUPOD_wV-kZoJlA1VlYPNjCgW0ILiyKCUhDiQECiUnGArbBV6YNBFg--v3nztZs=s96" width="44" height="44" alt="dotdash" /> | **Dot Dash** | Morse code trainer with real-time feedback. | <a href="https://play.google.com/store/apps/details?id=com.dotdash"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://dotdashapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| &nbsp; | **🤝 SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | <a href="https://sadahmadah.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+
+#### 🎮 Games
+| | App | What it does | Get it |
+| :-: | :--- | :--- | :--- |
+| <img src="https://play-lh.googleusercontent.com/3gg2TqRF8mJKJPwc7BIIkuiCaU1Ku6JpWel8a_fMBC6vLVlYLXUKxK5k0ERjNJqL_i6IY4vDUvcT0nmIQbClIzI=s96" width="44" height="44" alt="giga" /> | **Giga Man** | Retro 2D platformer with custom physics and boss fights. | <a href="https://play.google.com/store/apps/details?id=com.gigaman"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://gigaman.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| <img src="https://play-lh.googleusercontent.com/RBM508WUdkG2yf_w_GbfVqcBKx5UrdWijBvqVSOQ8LgspEPK0hXw4VGo34Z0o0TK24JUWldn6GyryLck4zbfEw=s96" width="44" height="44" alt="neon" /> | **Neon Runner** | Cyberpunk endless runner with procedural obstacles. | <a href="https://play.google.com/store/apps/details?id=com.neonrunner.game.official"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://playnoenrunner.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
+| &nbsp; | **🏎️ Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | <a href="https://cairorush.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a> |
 
 <br />
 
@@ -458,14 +471,14 @@ A differentiator in my engineering approach is first-hand experience running ent
 <div align="center">
 <table>
 <tr>
-<td align="center"><img src="https://api.memegen.link/images/drake/Debugging_with_print_statements/Writing_the_test_first.png?width=300" width="300" alt="Drake meme" /></td>
-<td align="center"><img src="https://api.memegen.link/images/fine/Production_is_down/This_is_fine.png?width=300" width="300" alt="This is fine meme" /></td>
-<td align="center"><img src="https://api.memegen.link/images/buzz/Widgets/Widgets_everywhere.png?width=300" width="300" alt="Widgets everywhere meme" /></td>
+<td align="center"><img src="https://api.memegen.link/images/drake/Debugging_with_print_statements/Writing_the_test_first.png?width=230" width="230" alt="Drake meme" /></td>
+<td align="center"><img src="https://api.memegen.link/images/fine/Production_is_down/This_is_fine.png?width=230" width="230" alt="This is fine meme" /></td>
+<td align="center"><img src="https://api.memegen.link/images/buzz/Widgets/Widgets_everywhere.png?width=230" width="230" alt="Widgets everywhere meme" /></td>
 </tr>
 <tr>
-<td align="center"><img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" alt="Typing" /></td>
-<td align="center"><img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300" alt="Coding" /></td>
-<td align="center"><img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Shipping" /></td>
+<td align="center"><img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="230" alt="Typing" /></td>
+<td align="center"><img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="230" alt="Coding" /></td>
+<td align="center"><img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="Shipping" /></td>
 </tr>
 </table>
 </div>
@@ -508,7 +521,7 @@ I'm open to **Senior Software Engineer, Senior Flutter / Mobile and real-time sy
   <br /><br />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:004e92,100:000428&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:004e92,100:000428&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=62" width="100%" alt="" />
 
 <div align="center">
   <sub>Built with curiosity and engineering discipline · © Ahmed Fawzy · Cairo, Egypt</sub>
