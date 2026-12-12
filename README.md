@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Branding -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=190&section=header&text=AHMED%20FAWZY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Flutter%20%26%20Real-Time%20Systems&descAlignY=60&descSize=20" width="100%" alt="Ahmed Fawzy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=190&section=header&text=AHMED%20FAWZY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Ahmed Fawzy" />
 
   <a href="https://github.com/ahmedfawzyjr">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer+%C2%B7+Flutter+%26+Real-Time+Systems;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play;Mr.Road%3A+0+%E2%86%92+Launch+in+9+Months+(4.8%E2%98%85+on+Google+Play);Top+750+on+LeetCode+%C2%B7+2%2C730+Solved" alt="Typing SVG" />
@@ -448,10 +448,6 @@ A differentiator in my engineering approach is first-hand experience running ent
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedfawzyjr&layout=compact&theme=dark&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&border_color=30363D" alt="Top Languages" height="165" />
   <br />
   <img src="https://streak-stats.demolab.com?user=ahmedfawzyjr&theme=dark&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&border=30363D" alt="GitHub Streak" height="165" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedfawzyjr&bg_color=0D1117&color=00D9FF&line=004E92&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph" width="95%" />
-  <br /><br />
-  <img src="https://github-profile-trophy.vercel.app/?username=ahmedfawzyjr&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
   <br /><br />
 </div>
 
