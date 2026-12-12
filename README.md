@@ -1,9 +1,11 @@
 <div align="center">
 
   <!-- Header Branding -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=170&section=header&text=AHMED%20FAWZY&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Ahmed Fawzy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=190&section=header&text=AHMED%20FAWZY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Flutter%20%26%20Real-Time%20Systems&descAlignY=60&descSize=20" width="100%" alt="Ahmed Fawzy" />
 
-  <h3>Senior Software Engineer · Mobile (Flutter) &amp; Real-Time Systems</h3>
+  <a href="https://github.com/ahmedfawzyjr">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer+%C2%B7+Flutter+%26+Real-Time+Systems;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play;Mr.Road%3A+0+%E2%86%92+Launch+in+9+Months+(4.8%E2%98%85+on+Google+Play);Top+750+on+LeetCode+%C2%B7+2%2C730+Solved" alt="Typing SVG" />
+  </a>
 
   <p>
     <strong>Cairo, Egypt</strong> &nbsp;|&nbsp;
@@ -11,16 +13,16 @@
     <a href="https://ahmed-fawzy.vercel.app">ahmed-fawzy.vercel.app</a>
   </p>
 
-  <a href="https://github.com/ahmedfawzyjr">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer+%C2%B7+Flutter+%26+Real-Time+Systems;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play;Mr.Road%3A+0+%E2%86%92+Launch+in+9+Months+(4.8%E2%98%85+on+Google+Play);Top+750+on+LeetCode+%C2%B7+2%2C730+Solved" alt="Typing SVG" />
-  </a>
-
   <!-- Hero Badges -->
   <p>
     <a href="https://www.linkedin.com/in/ahmedfawzyjr"><img src="https://img.shields.io/badge/Status-Open_to_Opportunities-00C853?style=for-the-badge&labelColor=0D1117&logo=checkmarx&logoColor=white" alt="Open to Opportunities" /></a>
     <img src="https://img.shields.io/badge/Experience-4%2B_Years-004E92?style=for-the-badge&labelColor=0D1117" alt="4+ Years Experience" />
     <img src="https://img.shields.io/badge/Apps_Shipped-15%2B-3DDC84?style=for-the-badge&labelColor=0D1117&logo=googleplay&logoColor=white" alt="15+ Apps Shipped" />
     <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://img.shields.io/badge/LeetCode-2%2C730_Solved_(Top_750)-FFA116?style=for-the-badge&labelColor=0D1117&logo=leetcode" alt="LeetCode 2730 Solved" /></a>
+  </p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=ahmedfawzyjr&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
+    <img src="https://img.shields.io/github/followers/ahmedfawzyjr?label=FOLLOWERS&style=for-the-badge&color=00D9FF&logo=github&labelColor=0D1117" alt="Followers" />
   </p>
 
   <p>
@@ -46,11 +48,50 @@
 
 ### 👤 About Me
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 I am a **Senior Software Engineer** with 4+ years of experience building mobile and real-time products end to end. I co-founded **Mr.Road**, shipped it from zero to the App Store and Google Play in 9 months, and have released 15+ apps across mobile and web.
 
-My foundation rests on two pillars: **production mobile engineering** (Flutter, Dart, BLoC, Clean Architecture) and **real-time systems** (WebSockets, SSE, Kafka, Redis, Go, Rust). Before software full-time I also served as a **Data Center & Network Engineer** (VMware vCenter/vSAN, firewalls, Windows Server), so I understand the stack from the UI down to the network.
+My foundation rests on two pillars: **production mobile engineering** (Flutter, Dart, BLoC, Clean Architecture) and **real-time systems** (WebSockets, SSE, Kafka, Redis, Go, Rust). I also served as a **Data Center & Network Engineer** (VMware vCenter/vSAN, firewalls, Windows Server), so I understand the stack from the UI down to the network.
 
 I care about code that is maintainable, tested and shipped on a repeatable pipeline: Clean Architecture, 70%+ test coverage, and automated releases with GitHub Actions and Fastlane.
+
+</td>
+<td width="38%" align="center" valign="middle">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding" />
+</td>
+</tr>
+</table>
+
+---
+
+### 🔭 What I'm Up To
+
+| 🔨 Building | 📚 Learning | 🌱 Exploring | 💼 Looking for |
+| :--- | :--- | :--- | :--- |
+| Scaling **Mr.Road** across Egypt's transit network | Go and Rust for backend services | **DeepStream**: AI inference on live streams | Senior Software Engineer / Senior Flutter roles |
+| **Xtmarts** marketplace | Kafka and Kubernetes in practice | **Halal OS**: privacy-first Linux with on-device AI | Remote worldwide or relocation in Europe |
+
+---
+
+### 🏆 Highlights
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>4.8★</h3><sub>Mr.Road on Google Play</sub></td>
+<td align="center" width="25%"><h3>9 months</h3><sub>Idea to App Store and Google Play</sub></td>
+<td align="center" width="25%"><h3>Top 750</h3><sub>LeetCode, 2,730 solved</sub></td>
+<td align="center" width="25%"><h3>Shell 2024</h3><sub>Intilaaqah Egypt Annual Award</sub></td>
+</tr>
+<tr>
+<td align="center"><h3>15+</h3><sub>Apps shipped</sub></td>
+<td align="center"><h3>70%+</h3><sub>Test coverage on Mr.Road</sub></td>
+<td align="center"><h3>-40%</h3><sub>Release cycle after CI/CD automation</sub></td>
+<td align="center"><h3>Grade A</h3><sub>Graduation project (iLearn)</sub></td>
+</tr>
+</table>
 
 ---
 
@@ -96,27 +137,35 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 
 ### 🧰 Core Tech Stack
 
-```
-Mobile            │ Flutter · Dart · BLoC · Riverpod · GetX · Firebase · Google Maps
-Real-Time/Backend │ Go · Rust · Node.js · Python · TypeScript · WebSockets · SSE · gRPC · Kafka · Redis
-Data              │ PostgreSQL · MongoDB · ClickHouse · MSSQL · SQLite
-Cloud & Tools     │ Docker · Kubernetes · Terraform · Linux · GitHub Actions · Fastlane · Prometheus · Grafana
-```
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,xcode,figma&perline=6" alt="Mobile" /><br />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,figma&perline=5" alt="Mobile" /><br />
   <img src="https://skillicons.dev/icons?i=go,rust,py,nodejs,ts,react&perline=6" alt="Languages" /><br />
   <img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mongodb,sqlite,graphql&perline=6" alt="Data and streaming" /><br />
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,linux,githubactions,git&perline=6" alt="Cloud and DevOps" /><br />
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,pytorch,vercel,vscode,postman&perline=6" alt="Observability, AI and tools" />
 </p>
 
----
+<table align="center">
+<tr><td><b>Mobile</b></td><td>Flutter · Dart · BLoC · Riverpod · GetX · Firebase · Google Maps</td></tr>
+<tr><td><b>Real-Time / Backend</b></td><td>Go · Rust · Node.js · Python · TypeScript · WebSockets · SSE · gRPC · Kafka · Redis</td></tr>
+<tr><td><b>Data</b></td><td>PostgreSQL · MongoDB · ClickHouse · MSSQL · SQLite</td></tr>
+<tr><td><b>Cloud & Tools</b></td><td>Docker · Kubernetes · Terraform · Linux · GitHub Actions · Fastlane · Prometheus · Grafana</td></tr>
+</table>
 
+---
 ### 🚀 Featured Systems
 
-#### 🚇 1. Mr.Road — Multimodal Transit Platform
+<table>
+<tr>
+<td width="90" align="center"><img src="https://play-lh.googleusercontent.com/GD4tFvIvuXEhS1UQlNXaNBHObQHY4LVCg6lptzQFlAdRUcQjX1Uh54mgeDiwCv3Exy7KXDONe21Yzs-SDrcTFw=s96" width="72" height="72" alt="mrroad" /></td>
+<td>
+
+#### 1. Mr.Road — Multimodal Transit Platform
 <img src="https://img.shields.io/badge/Role-Co--Founder_%26_CTO-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Apr_2024-Present-555?style=flat-square" /> <img src="https://img.shields.io/badge/Google_Play-4.8★-3DDC84?style=flat-square&logo=googleplay&logoColor=white" />
+
+</td>
+</tr>
+</table>
 
 > **Stack:** Flutter, Dart, BLoC, Clean Architecture, WebSockets/SSE, Firebase, Google Maps, GitHub Actions, Fastlane
 
@@ -125,51 +174,104 @@ Cloud & Tools     │ Docker · Kubernetes · Terraform · Linux · GitHub Actio
 - **Data**: 89 Cairo Metro stations, 505 Greater Cairo bus lines, railways, LRT, BRT, the Alexandria tram, 145 EV charging and 93 fuel stations.
 - **Payments**: payment flows with webhook reconciliation and idempotent retries.
 - **Delivery**: automated releases with GitHub Actions and Fastlane (40% shorter release cycle), 70%+ test coverage, 30% faster startup.
-- **Links**: [Website](https://mrroadapp.com) · [App Store](https://apps.apple.com/us/app/mr-road/id6740568833) · [Google Play](https://play.google.com/store/apps/details?id=com.mr_road_app_v3)
 
+<a href="https://mrroadapp.com"><img src="https://img.shields.io/badge/Website-mrroadapp.com-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" /></a>
 <a href="https://apps.apple.com/us/app/mr-road/id6740568833"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" /></a>
 <a href="https://play.google.com/store/apps/details?id=com.mr_road_app_v3"><img src="https://img.shields.io/badge/Google_Play-Get_it-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
 
+#### 🏗️ How Mr.Road is built
+
+```mermaid
+flowchart LR
+    subgraph Client["📱 Flutter app (iOS · Android)"]
+      UI[UI widgets] --> BLoC[BLoC state]
+      BLoC --> Repo[Repositories<br/>Clean Architecture]
+    end
+    Repo -- REST --> API[Backend API]
+    Repo <-- WebSockets / SSE --> RT[Real-time trip service]
+    Repo --> Maps[Google Maps]
+    API --> Pay[Payment gateway<br/>webhooks + idempotent retries]
+    CI[GitHub Actions + Fastlane] -. automated releases .-> Client
+```
+
 ---
 
-#### ⚡ 2. DeepStream — Open-Source AI Inference Platform
+<table>
+<tr>
+<td width="90" align="center"><img src="https://skillicons.dev/icons?i=go,rust&perline=2" width="80" alt="DeepStream" /></td>
+<td>
+
+#### 2. DeepStream — Open-Source AI Inference Platform
 <img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Sep_2025-Present-555?style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 > **Stack:** Go, Rust, Python, Kafka, Redis, PostgreSQL, ClickHouse, Docker, Kubernetes, Terraform, Flutter, React
 
 - Designed a low-latency, fault-tolerant platform for AI inference on live video and audio streams.
 - Designed Kafka and Redis Streams ingestion behind Go gateways with rate limiting, circuit breakers and failover.
 - Implemented a Rust inference runtime with dynamic batching and GPU-to-CPU fallback; built Flutter SDKs and React dashboards.
-- **Links**: [GitHub](https://github.com/ahmedfawzyjr/Deep-Stream)
+
+<a href="https://github.com/ahmedfawzyjr/Deep-Stream"><img src="https://img.shields.io/badge/GitHub-Deep--Stream-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 ---
 
-#### 🐧 3. Halal OS — Privacy-First Linux OS *(in development)*
+<table>
+<tr>
+<td width="90" align="center"><img src="https://skillicons.dev/icons?i=linux,rust&perline=2" width="80" alt="Halal OS" /></td>
+<td>
+
+#### 3. Halal OS — Privacy-First Linux OS *(in development)*
 <img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Jun_2026-Present-555?style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 > **Stack:** Rust, Go, Python, Debian, Wayland, gRPC, Docker, Kubernetes, Ollama
 
 - Designing an open-source, privacy-first Debian-based Linux OS with on-device AI content filtering (Ollama), Rust and Go system services and gRPC APIs.
 - Built a public prototype and demo; companion apps are in progress.
-- **Links**: [GitHub](https://github.com/ahmedfawzyjr/Halal-OS) · [Live demo](https://halalosdemo.vercel.app)
+
+<a href="https://github.com/ahmedfawzyjr/Halal-OS"><img src="https://img.shields.io/badge/GitHub-Halal--OS-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://halalosdemo.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-halalosdemo-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
 
 ---
 
-#### 📦 4. Xtmarts — E-Commerce & Delivery Platform
+<table>
+<tr>
+<td width="90" align="center"><img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="72" height="72" alt="xt" /></td>
+<td>
+
+#### 4. Xtmarts — E-Commerce & Delivery Platform
 <img src="https://img.shields.io/badge/Jun_2025-Present-555?style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 > **Stack:** Flutter, BLoC, REST APIs, Firebase
 
 - Shipped a multi-vendor marketplace on iOS and Android with real-time order tracking, a merchant dashboard and multi-role authentication.
-- **Links**: [App Store](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Google Play](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz)
+
+<a href="https://apps.apple.com/eg/app/xtmarts/id6743351059"><img src="https://img.shields.io/badge/App_Store-Xtmarts-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz"><img src="https://img.shields.io/badge/Google_Play-Xtmarts-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
 
 ---
 
-#### 🎓 5. iLearn — Graduation Project (Grade A)
-> **Stack:** Flutter, VR, REST APIs
+<table>
+<tr>
+<td width="90" align="center"><img src="https://skillicons.dev/icons?i=flutter&perline=1" width="64" alt="iLearn" /></td>
+<td>
 
-- Flutter and VR learning platform with full REST API integration, awarded **Grade A** at Future Academy.
-- **Links**: [Live](https://ilearnapp.vercel.app/)
+#### 5. iLearn — Graduation Project (Grade A)
+Flutter and VR learning platform with full REST API integration, awarded **Grade A** at Future Academy. &nbsp; <a href="https://ilearnapp.vercel.app/"><img src="https://img.shields.io/badge/Live-ilearnapp-00D9FF?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -180,24 +282,24 @@ Cloud & Tools     │ Docker · Kubernetes · Terraform · Linux · GitHub Actio
 
 <br />
 
-| # | App | What it does | Links |
+| | App | What it does | Links |
 | :-: | :--- | :--- | :--- |
-| 1 | **Mr.Road** | Multimodal transit planner for Egypt. | [Web](https://mrroadapp.com) · [iOS](https://apps.apple.com/us/app/mr-road/id6740568833) · [Android](https://play.google.com/store/apps/details?id=com.mr_road_app_v3) |
-| 2 | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | [iOS](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Android](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) |
-| 3 | **Khawatm** | AR ring try-on with camera-based finger sizing. | [Web](https://khawatm.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.khawatm) |
-| 4 | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | [Android](https://play.google.com/store/apps/details?id=com.echo.connect.offline) |
-| 5 | **Halal Player** | Media player with on-device AI content filtering. | [Android](https://play.google.com/store/apps/details?id=com.halalplayer) |
-| 6 | **Shaheber** | Pet adoption and vet care marketplace in Egypt. | [Web](https://shaheber.com/) · [Android](https://play.google.com/store/apps/details?id=com.shaheber) |
-| 7 | **Maskan** | Shared-living app: bill splitting, InstaPay tracking, chores. | [Web](https://maskanapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.maskanapp) |
-| 8 | **Inflato** | Inflation and purchasing-power calculator for 150+ countries. | [Web](https://inflatoapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.inflato.app) |
-| 9 | **Taqawim** | Hijri and Gregorian calendar converter. | [Web](https://taqawim.vercel.app/en) · [Android](https://play.google.com/store/apps/details?id=com.taqawimapp) |
-| 10 | **Moslsleeko** | Arabic audio drama and radio streaming with offline caching. | [Web](https://moslsleeko.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.moslsleeko) |
-| 11 | **Dot Dash** | Morse code trainer with real-time feedback. | [Web](https://dotdashapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.dotdash) |
-| 12 | **Giga Man** | Retro 2D platformer with custom physics and boss fights. | [Web](https://gigaman.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.gigaman) |
-| 13 | **Neon Runner** | Cyberpunk endless runner with procedural obstacles. | [Web](https://playnoenrunner.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.neonrunner.game.official) |
-| 14 | **Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | [Web](https://cairorush.vercel.app/) |
-| 15 | **Hayatk** | 4,160-week life calendar with habit tracking and journaling. | [Web](https://hayatk.vercel.app/) |
-| 16 | **SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | [Web](https://sadahmadah.vercel.app/) |
+| <img src="https://play-lh.googleusercontent.com/GD4tFvIvuXEhS1UQlNXaNBHObQHY4LVCg6lptzQFlAdRUcQjX1Uh54mgeDiwCv3Exy7KXDONe21Yzs-SDrcTFw=s96" width="40" height="40" alt="mrroad" /> | **Mr.Road** | Multimodal transit planner for Egypt. | [Web](https://mrroadapp.com) · [iOS](https://apps.apple.com/us/app/mr-road/id6740568833) · [Android](https://play.google.com/store/apps/details?id=com.mr_road_app_v3) |
+| <img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="40" height="40" alt="xt" /> | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | [iOS](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Android](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) |
+| <img src="https://play-lh.googleusercontent.com/TMehS4wDhRxXPtk8sP31mjaouE5nOnhmTskaAp53N6UXsomqLnnUN9n0Cgvprr03K6OprUTs4SNBgmi_i83l6Q=s96" width="40" height="40" alt="khawatm" /> | **Khawatm** | AR ring try-on with camera-based finger sizing. | [Web](https://khawatm.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.khawatm) |
+| <img src="https://play-lh.googleusercontent.com/oamZfgVBnkRpG5xtphmPjrqcLSgYjOK7avGOn5fJ4tFWvVzfySexSFOLASikoXtO3rLf6aUy7R1Hx7VUa5Au=s96" width="40" height="40" alt="echo" /> | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | [Android](https://play.google.com/store/apps/details?id=com.echo.connect.offline) |
+| <img src="https://play-lh.googleusercontent.com/5GSQ9o0OVN-uXX0e0JIECLUrL4dinn0VPq9sg-6vsiueM95McJ7UrckvZcWf3wQe3yfkdbOPSh3olmtotoDw=s96" width="40" height="40" alt="player" /> | **Halal Player** | Media player with on-device AI content filtering. | [Android](https://play.google.com/store/apps/details?id=com.halalplayer) |
+| <img src="https://play-lh.googleusercontent.com/gVfbGmiUU5TIrr471YkyUwiooxmyPQICG4CDk9aHZD_8pO2oNkICsaMPqhgTzrIzzQFydd3YtiO9LF8gPH-x=s96" width="40" height="40" alt="shaheber" /> | **Shaheber** | Pet adoption and vet care marketplace in Egypt. | [Web](https://shaheber.com/) · [Android](https://play.google.com/store/apps/details?id=com.shaheber) |
+| <img src="https://play-lh.googleusercontent.com/Hlv-zjXfF9m3wgP48W6pO8Rz9TRwsC3WUwtLKnH5qZU-l-JvmxPjdj0KUy_vAgp5Lno1OkZ7VSCXSafZ7Sn_QA=s96" width="40" height="40" alt="maskan" /> | **Maskan** | Shared-living app: bill splitting, InstaPay tracking, chores. | [Web](https://maskanapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.maskanapp) |
+| <img src="https://play-lh.googleusercontent.com/82FZ56wyqRH9a6haTpHXvZD2zfW2tCBzUIApoPnknoW4ClEyyongE054rBerwMnVXmKnqqcQEffu-SD1YRmT4bk=s96" width="40" height="40" alt="inflato" /> | **Inflato** | Inflation and purchasing-power calculator for 150+ countries. | [Web](https://inflatoapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.inflato.app) |
+| <img src="https://play-lh.googleusercontent.com/sy-F86knoaPVi_n90gGBFqmePXS1168Rqwc9FIe_VvbT_bs4ETMn8pRg_h3Xm8QYGviHkrzayMMbsgBCHC9sIQQ=s96" width="40" height="40" alt="taqawim" /> | **Taqawim** | Hijri and Gregorian calendar converter. | [Web](https://taqawim.vercel.app/en) · [Android](https://play.google.com/store/apps/details?id=com.taqawimapp) |
+| <img src="https://play-lh.googleusercontent.com/buqXEbewg0RWsLUmXK2P3cudE3TNcmV_nLiS4HD-8MxGslqcvFq2nFxNjLb5T-bck0eswkyH4z1ZghBGtNc-tA=s96" width="40" height="40" alt="mosl" /> | **Moslsleeko** | Arabic audio drama and radio streaming with offline caching. | [Web](https://moslsleeko.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.moslsleeko) |
+| <img src="https://play-lh.googleusercontent.com/KDUALvX08i9wrHudINSEUUxveUPOD_wV-kZoJlA1VlYPNjCgW0ILiyKCUhDiQECiUnGArbBV6YNBFg--v3nztZs=s96" width="40" height="40" alt="dotdash" /> | **Dot Dash** | Morse code trainer with real-time feedback. | [Web](https://dotdashapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.dotdash) |
+| <img src="https://play-lh.googleusercontent.com/3gg2TqRF8mJKJPwc7BIIkuiCaU1Ku6JpWel8a_fMBC6vLVlYLXUKxK5k0ERjNJqL_i6IY4vDUvcT0nmIQbClIzI=s96" width="40" height="40" alt="giga" /> | **Giga Man** | Retro 2D platformer with custom physics and boss fights. | [Web](https://gigaman.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.gigaman) |
+| <img src="https://play-lh.googleusercontent.com/RBM508WUdkG2yf_w_GbfVqcBKx5UrdWijBvqVSOQ8LgspEPK0hXw4VGo34Z0o0TK24JUWldn6GyryLck4zbfEw=s96" width="40" height="40" alt="neon" /> | **Neon Runner** | Cyberpunk endless runner with procedural obstacles. | [Web](https://playnoenrunner.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.neonrunner.game.official) |
+|  | **🏎️ Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | [Web](https://cairorush.vercel.app/) |
+|  | **📅 Hayatk** | 4,160-week life calendar with habit tracking and journaling. | [Web](https://hayatk.vercel.app/) |
+|  | **🤝 SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | [Web](https://sadahmadah.vercel.app/) |
 
 <br />
 
@@ -206,7 +308,6 @@ Cloud & Tools     │ Docker · Kubernetes · Terraform · Linux · GitHub Actio
 </details>
 
 ---
-
 ### 💼 Professional Experience
 
 <table>
@@ -236,6 +337,25 @@ Built Flutter features integrating REST APIs with BLoC in an Agile/Scrum team; w
 Organized Flutter, Data Science and AI workshops for 200+ students.</td>
 </tr>
 </table>
+
+#### 🧭 Career Timeline
+
+```mermaid
+timeline
+    title Career path
+    2018-2022 : BSc Computer Science (Future Academy)
+    2020-2021 : GDSC Core Team, 200+ students
+    2022 : Algoriza Flutter Developer
+         : iLearn graduation project (Grade A)
+    2022-2023 : GOMYCODE UI/UX Instructor
+    2023-2024 : Data Center and Network Engineer (military service)
+    2024 : Co-Founder and CTO, Mr.Road
+         : Shell Intilaaqah Award
+    2025 : Xtmarts marketplace
+         : DeepStream
+    2026 : Halal OS
+         : IBM AI Engineering and DevOps certificates
+```
 
 ---
 
@@ -311,6 +431,13 @@ A differentiator in my engineering approach is first-hand experience running ent
   <a href="https://drive.google.com/drive/folders/1kvJhnMO2_x_GBxUWGMGcz504i2bAJiCE"><img src="https://img.shields.io/badge/Google_Drive-Certificates-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
 </p>
 
+#### 🌍 Languages
+<p>
+  <img src="https://img.shields.io/badge/Arabic-Native-C8102E?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/English-C1-004E92?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/German-B1-FFCE00?style=for-the-badge&labelColor=0D1117" />
+</p>
+
 ---
 
 ### 📈 GitHub Stats & Activity
@@ -322,6 +449,29 @@ A differentiator in my engineering approach is first-hand experience running ent
   <br />
   <img src="https://streak-stats.demolab.com?user=ahmedfawzyjr&theme=dark&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&border=30363D" alt="GitHub Streak" height="165" />
   <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedfawzyjr&bg_color=0D1117&color=00D9FF&line=004E92&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph" width="95%" />
+  <br /><br />
+  <img src="https://github-profile-trophy.vercel.app/?username=ahmedfawzyjr&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
+  <br /><br />
+</div>
+
+---
+
+### 🎬 Dev Life in Memes & GIFs
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://api.memegen.link/images/drake/Debugging_with_print_statements/Writing_the_test_first.png?width=300" width="300" alt="Drake meme" /></td>
+<td align="center"><img src="https://api.memegen.link/images/fine/Production_is_down/This_is_fine.png?width=300" width="300" alt="This is fine meme" /></td>
+<td align="center"><img src="https://api.memegen.link/images/buzz/Widgets/Widgets_everywhere.png?width=300" width="300" alt="Widgets everywhere meme" /></td>
+</tr>
+<tr>
+<td align="center"><img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" alt="Typing" /></td>
+<td align="center"><img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300" alt="Coding" /></td>
+<td align="center"><img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Shipping" /></td>
+</tr>
+</table>
 </div>
 
 ---
