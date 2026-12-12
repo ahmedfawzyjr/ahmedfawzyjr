@@ -1,283 +1,369 @@
 <div align="center">
 
-```text
-                               ......:=%@%#
-                           .-=====#%%%%@@@@@@@%
-                        ++@@@@@@@@@@@@@@@@@@@@@@@@
-                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-                    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-                   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-                 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-                @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-               @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#
-              @@@@@@@@@@%##=-===*%%@@%#*+++++++#@@@@@@@@@@@@
-             @@@@@@@@*=----------------======+++++##@@@@@@@@@
-            @@@@@@@+-------::::-:-::-:::::-===++++**+*#@@@@@@@
-            @@@@@@+:::--::....::::::::-:..::-==++++***+#@@@@@@
-           @@@@@%+:::::::.  ...-:-::::::===+====+++**#*+%@@@@@@
-          @@@@@@=:-=--:::::::=-=:-===--------===+++**%*+%@@@@@@=
-          @@@@@@+--+--::::::-======+++-:-:::::-=+++**%*+%@@@@@@=
-          @@@@@@=:==--:.......:-======-.......:=++***#*+@@@@@@@-
-         @@@@@@@=:=+-:. ........:::::-:. .:+*+*##***##%+%@@@@@@-.
-         @@@@@@@-:+-==-*#@@@@@%+:.:::=: .+@@@@@@@@@@@@%*+@@@@@@-.
-         @@@@@@=:=+@@@@@@@@@@@@@+:-----:=@@@@@@@@@@@@@@#=+@@@@@-.
-        :*@@@@#.:=@@@@@@@%##%%#*=:...-=*%%%%%*++*#%%##@@++%@@@@:..
-        .=@@@@#::%@*+#=:..:-*%%#*=:..:+@@%%*+*##@@%##*+##+#@@@%...
-        .=@@@@#:-=..=:+#@*@@=*%#+=--.:*@%%%#=+@@@%*@@####*#@@@%...
-        .=@@@@%::---+##+*###=**==:*-:-+%#%#*=---===+#%%%#++@@@@@=:
-        .-%@@@%.-=++=+=-=+*#**=:..*---*%****#*++**##***#+++@@@%%@-
-        :@#=@@% :===+-:---:::- .::+-:-+%#*+--+-:::---=+*#*+@@%%*@-
-        :@++#@@..:::::::::::...::-::::=##**=:::.::::-==*@#*@@+#*@-
-        :@++:%@:::.  ....::::::.+=..:::=##**--:::::::-=+##*@@#+#@-
-         @*-.#%-::..   ..::-:=-.:..   :=*%###+=-::::-==+#%#@@@*+@
-         @*.+*-=::.......-#=.*++#%*-:-*#@@%%@#**====+++#%%*@@@#*@
-         *#-%#==:==:....=%=.::+*++*%%%@%%@@@%##*%#+=++*%%#%%++=%@
-          @*--:+:-+::::+%=:--------+##############%+=*#@##@#**#%
-          @*-::+=:+:::+@=::----::-=+##*++++**#%%#*##+*#@*#@@@@%=
-          :**+*@+:+-::=*-=++*%%@%%%@@@@@@@@@@@@@%*=+=#@%*%@:--:.
-           .::++#:-+:::--=+@@*-=-=-=+=-==--:#@@#+-.:#@@##@#....
-            ....@+:--::::-:=@@##++:::::-*##%@@*++:.#@%##%@-...
-            ....=@=----::::::+%###%##%###@@%#*++*.+@##%%@+:...
-             ...:@@+==---::::::=***#%#%@@%***+**:+%%%%@@@....
-              ..:@*%#===--:::::::=+*##****+++*+:*@%#%@@@@...
-               ::@=.+#+=====-:::::-=++*###*+*=+#@@%%@@%@@.:
-                -@=..=%#+=+++==========+**###%%@@%@@@@%@@.
-```
+  <!-- Header Branding -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=170&section=header&text=AHMED%20FAWZY&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Ahmed Fawzy" />
 
-<sub>👆 me, rendered in ASCII · `ahmed@cairo:~$ whoami`</sub>
+  <h3>Senior Software Engineer · Mobile (Flutter) &amp; Real-Time Systems</h3>
 
-</div>
+  <p>
+    <strong>Cairo, Egypt</strong> &nbsp;|&nbsp;
+    <a href="mailto:ahmedfawzyjrbusiness@gmail.com">ahmedfawzyjrbusiness@gmail.com</a> &nbsp;|&nbsp;
+    <a href="https://ahmed-fawzy.vercel.app">ahmed-fawzy.vercel.app</a>
+  </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000428,50:004e92,100:00D9FF&height=260&section=header&text=Ahmed%20Fawzy&fontSize=78&fontColor=ffffff&animation=twinkling&desc=Senior%20Flutter%20Engineer%20%C2%B7%20Co-Founder%20%26%20CTO%20%40%20Mr.Road&descSize=20&descAlignY=72" width="100%" />
-</p>
-
-<p align="center">
   <a href="https://github.com/ahmedfawzyjr">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=900&color=00D9FF&center=true&vCenter=true&width=820&lines=Senior+Flutter+Engineer+%E2%80%94+Real-Time+Systems+%26+Payments;Co-Founder+%26+CTO+%40+Mr.Road+%E2%80%94+0%E2%86%92Market+in+9+Months;2%2C730+LeetCode+Problems+Solved+(788+Hard);Flutter+%C2%B7+Dart+%C2%B7+Go+%C2%B7+Rust+%C2%B7+Kafka+%C2%B7+Kubernetes;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer+%C2%B7+Flutter+%26+Real-Time+Systems;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play;Mr.Road%3A+0+%E2%86%92+Launch+in+9+Months+(4.8%E2%98%85+on+Google+Play);Top+750+on+LeetCode+%C2%B7+2%2C730+Solved" alt="Typing SVG" />
   </a>
-</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahmedfawzyjr&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/ahmedfawzyjr?label=FOLLOWERS&style=for-the-badge&color=00D9FF&logo=github" />
-  <img src="https://img.shields.io/badge/STATUS-Open%20to%20Opportunities-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" />
-</p>
+  <!-- Hero Badges -->
+  <p>
+    <a href="https://www.linkedin.com/in/ahmedfawzyjr"><img src="https://img.shields.io/badge/Status-Open_to_Opportunities-00C853?style=for-the-badge&labelColor=0D1117&logo=checkmarx&logoColor=white" alt="Open to Opportunities" /></a>
+    <img src="https://img.shields.io/badge/Experience-4%2B_Years-004E92?style=for-the-badge&labelColor=0D1117" alt="4+ Years Experience" />
+    <img src="https://img.shields.io/badge/Apps_Shipped-15%2B-3DDC84?style=for-the-badge&labelColor=0D1117&logo=googleplay&logoColor=white" alt="15+ Apps Shipped" />
+    <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://img.shields.io/badge/LeetCode-2%2C730_Solved_(Top_750)-FFA116?style=for-the-badge&labelColor=0D1117&logo=leetcode" alt="LeetCode 2730 Solved" /></a>
+  </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Experience-4%2B%20Years-0052CC?style=for-the-badge&logo=clockify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apps%20Shipped-15%2B-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" />
-  <img src="https://img.shields.io/badge/LeetCode-2%2C730%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  <img src="https://img.shields.io/badge/Mr.Road-4.8%E2%98%85%20Google%20Play-FFD700?style=for-the-badge&logo=googleplay&logoColor=black" />
-</p>
-
-<h2><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" /> About Me</h2>
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-I'm a **Senior Flutter Engineer** and **Co-Founder & CTO of [Mr.Road](https://mrroadapp.com/)**, based in Cairo. I design, ship and scale production mobile products, from architecture and real-time backends to payments and store releases.
-
-- 🚇 **Mr.Road**: live multimodal mobility app, zero to App Store and Google Play in **9 months**. Covers metro, rail, LRT, BRT, buses and trams. **4.8★ on Google Play**.
-- 🏗️ **Architecture**: Clean Architecture + BLoC, WebSockets / SSE, tokenized payments, Fastlane + GitHub Actions.
-- ⚙️ **Systems**: Go and Rust services, Kafka / Redis streaming, Kubernetes, Terraform.
-- 🏆 **Recognition**: Shell Intilaaqah Egypt Annual Award 2024 (Shell Egypt × Flat6Labs).
-- 🌍 **Languages**: Arabic (native) · English (C1) · German (B1)
-- 💼 **Open to** Senior Flutter / Mobile Lead roles.
-
-</td>
-<td width="42%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" />
-</td>
-</tr>
-</table>
-
-```dart
-class AhmedFawzy extends Engineer {
-  final role      = 'Senior Flutter Engineer · Co-Founder & CTO @ Mr.Road';
-  final location  = 'Cairo, Egypt 🇪🇬';
-  final mobile    = ['Flutter', 'Dart', 'BLoC', 'Clean Architecture'];
-  final backend   = ['Go', 'Rust', 'Node.js', 'Python'];
-  final realtime  = ['WebSockets', 'SSE', 'Kafka', 'Redis'];
-  final infra     = ['Docker', 'Kubernetes', 'Terraform', 'GitHub Actions'];
-  final currently = 'Scaling Mr.Road across Egypt’s transit network';
-
-  @override
-  String get motto => 'Ship it, measure it, make it faster.';
-}
-```
-
-## 🧭 Journey
-
-```mermaid
-timeline
-    title Career path
-    2017-2021 : Freelance mobile & web projects (Upwork)
-    2022      : iLearn graduation project (Grade A)
-    2022-2023 : Algoriza · GOMYCODE (Flutter & UI/UX)
-    2023-2024 : Data Center & Network Engineer (military service)
-    2024-now  : Co-Founder & CTO, Mr.Road
-              : Shell Intilaaqah Award 2024
-```
-
-## 🏗️ How Mr.Road is built
-
-```mermaid
-flowchart LR
-    subgraph Client["📱 Flutter app (iOS · Android)"]
-      UI[UI widgets] --> BLoC[BLoC state]
-      BLoC --> Repo[Repositories<br/>Clean Architecture]
-    end
-    Repo -- REST --> API[API gateway]
-    Repo <-- WebSockets / SSE --> RT[Real-time trip service]
-    API --> Route[Routing & geospatial engine]
-    API --> Pay[Tokenized payments]
-    RT --> Cache[(Redis)]
-    Route --> DB[(PostgreSQL)]
-    Pay --> DB
-    CI[GitHub Actions + Fastlane] -. releases .-> Client
-```
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| Area | Tools |
-|:---:|:---:|
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,firebase,androidstudio" /> |
-| **Backend & Systems** | <img src="https://skillicons.dev/icons?i=go,rust,nodejs,ts,python,fastapi,graphql" /> |
-| **Data & Messaging** | <img src="https://skillicons.dev/icons?i=postgresql,redis,kafka,mongodb,sqlite" /> |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,gcp,linux,nginx" /> |
-| **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" /> |
-| **Tooling** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" /> |
+  <p>
+    <em>"I design, build and ship production software end to end: Flutter apps on the App Store and Google Play, real-time backends, payment flows and automated releases, with a growing focus on Go, Rust and cloud infrastructure."</em>
+  </p>
 
 </div>
 
-## 🚀 Featured Projects
+---
+
+### 📊 Quick Profile Metrics
+
+| Metric | Detail & Engineering Context |
+| :--- | :--- |
+| **4+ Years Experience** | Production mobile engineering with Flutter, plus real-time backends (Go/Rust/Node) and cloud infrastructure on independent projects. |
+| **15+ Apps Shipped** | Android, iOS and web apps live on the App Store, Google Play and the web. Full list below. |
+| **0 → Launch in 9 Months** | Co-founded **Mr.Road**, a multimodal transit platform. **4.8★ on Google Play**. |
+| **89 Metro Stations · 505 Bus Lines** | Integrated Cairo Metro, Greater Cairo buses, railways, LRT, BRT and the Alexandria tram, plus 145 EV charging and 93 fuel stations. |
+| **2,730 LeetCode Solved** | Top 750 globally; strong in data structures, graphs, DP and system design. |
+| **Shell Intilaaqah Award 2024** | Represented Mr.Road at the Shell Egypt × Flat6Labs annual award. |
+
+---
+
+### 👤 About Me
+
+I am a **Senior Software Engineer** with 4+ years of experience building mobile and real-time products end to end. I co-founded **Mr.Road**, shipped it from zero to the App Store and Google Play in 9 months, and have released 15+ apps across mobile and web.
+
+My foundation rests on two pillars: **production mobile engineering** (Flutter, Dart, BLoC, Clean Architecture) and **real-time systems** (WebSockets, SSE, Kafka, Redis, Go, Rust). Before software full-time I also served as a **Data Center & Network Engineer** (VMware vCenter/vSAN, firewalls, Windows Server), so I understand the stack from the UI down to the network.
+
+I care about code that is maintainable, tested and shipped on a repeatable pipeline: Clean Architecture, 70%+ test coverage, and automated releases with GitHub Actions and Fastlane.
+
+---
+
+### 🛠️ What I Build
+
+```
+┌───────────────────────────────────────┬───────────────────────────────────────┐
+│ 📱 Production Mobile Apps             │ ⚡ Real-Time Systems                   │
+│ Flutter / Dart / BLoC / Clean Arch    │ WebSockets / SSE / Kafka / Redis      │
+│ iOS & Android store releases          │ Live tracking, driver matching        │
+├───────────────────────────────────────┼───────────────────────────────────────┤
+│ 🧠 AI & Inference                     │ 💳 Payments & Maps                    │
+│ Rust / Go / Python / Ollama           │ Payment gateways, webhooks, retries   │
+│ On-device AI, LLMs, RAG, LangChain    │ Google Maps, geolocation, routing     │
+├───────────────────────────────────────┼───────────────────────────────────────┤
+│ ☁️ Infrastructure & DevOps            │ 🏗️ Architecture & Quality             │
+│ Docker / Kubernetes / Terraform       │ Clean Architecture, SOLID, code review│
+│ GitHub Actions / Fastlane CI/CD       │ Unit, widget & integration testing    │
+└───────────────────────────────────────┴───────────────────────────────────────┘
+```
+
+---
+
+### 🎯 Engineering Focus
+
+#### 📱 Mobile Engineering (iOS & Android)
+- **Frameworks & State**: Flutter, Dart, BLoC, Riverpod, GetX, Firebase.
+- **Mobile Infrastructure**: Google Maps, background geolocation, offline-first storage, payment gateways, store releases.
+
+#### ⚡ Real-Time & Backend
+- **Real-Time**: WebSockets, Server-Sent Events, gRPC, trip-session and driver-matching pipelines.
+- **Backend**: Go, Rust, Node.js, Python, TypeScript, REST APIs, microservices; Kafka and Redis Streams for ingestion.
+- **Databases**: PostgreSQL, MongoDB, ClickHouse, MSSQL, SQLite.
+
+#### ☁️ Cloud & DevOps
+- **Containers & IaC**: Docker, Kubernetes, Terraform, Linux.
+- **Delivery**: GitHub Actions, Fastlane, automated store releases (40% shorter release cycle on Mr.Road).
+
+#### 🧠 AI
+- **Applied AI**: on-device AI, LLMs, RAG, LangChain, PyTorch, local models with Ollama. Certified through IBM AI Engineering.
+
+---
+
+### 🧰 Core Tech Stack
+
+```
+Mobile            │ Flutter · Dart · BLoC · Riverpod · GetX · Firebase · Google Maps
+Real-Time/Backend │ Go · Rust · Node.js · Python · TypeScript · WebSockets · SSE · gRPC · Kafka · Redis
+Data              │ PostgreSQL · MongoDB · ClickHouse · MSSQL · SQLite
+Cloud & Tools     │ Docker · Kubernetes · Terraform · Linux · GitHub Actions · Fastlane · Prometheus · Grafana
+```
 
 <p align="center">
-  <a href="https://github.com/ahmedfawzyjr/Deep-Stream"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedfawzyjr&repo=Deep-Stream&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" /></a>
-  <a href="https://github.com/ahmedfawzyjr/Halal-OS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedfawzyjr&repo=Halal-OS&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" /></a>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,xcode,figma&perline=6" alt="Mobile" /><br />
+  <img src="https://skillicons.dev/icons?i=go,rust,py,nodejs,ts,react&perline=6" alt="Languages" /><br />
+  <img src="https://skillicons.dev/icons?i=kafka,redis,postgres,mongodb,sqlite,graphql&perline=6" alt="Data and streaming" /><br />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,linux,githubactions,git&perline=6" alt="Cloud and DevOps" /><br />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,pytorch,vercel,vscode,postman&perline=6" alt="Observability, AI and tools" />
 </p>
 
-| | Project | What it is | Stack | Links |
-|:---:|:---|:---|:---|:---|
-| 🚇 | **Mr.Road** | Multimodal trip planner across metro, rail, LRT, BRT, buses and trams. 0 → market in 9 months, 4.8★ on Google Play. | Flutter · BLoC · WebSockets/SSE · Google Maps | [Web](https://mrroadapp.com) · [Play](https://play.google.com/store/apps/details?id=com.mr_road_app_v3) · [App Store](https://apps.apple.com/us/app/mr-road/id6740568833) |
-| 🎥 | **DeepStream** | Real-time video/audio AI inference: Go microservices, Rust GPU batching, Kafka/Redis, ClickHouse on Kubernetes. | Go · Rust · Python · Kafka · K8s | [GitHub](https://github.com/ahmedfawzyjr/Deep-Stream) |
-| 🐧 | **Halal OS** | Open-source, AI-native Debian-based Linux distribution with Rust/Go services and a local AI runtime. | Rust · Go · Python · Wayland | [GitHub](https://github.com/ahmedfawzyjr/Halal-OS) · [Demo](https://halalosdemo.vercel.app) |
-| 🛒 | **Xtmarts** | Multi-vendor e-commerce and delivery apps with real-time order tracking. | Flutter · BLoC · Firebase | [Play](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) · [App Store](https://apps.apple.com/eg/app/xtmarts/id6743351059) |
-| 📡 | **Echo** | Off-grid P2P messaging over Bluetooth mesh and WiFi Direct. | Flutter · BLE Mesh · E2E | [Play](https://play.google.com/store/apps/details?id=com.echo.connect.offline) |
-| 🏠 | **Maskan** | Real-estate and shared-home app with neighborhood maps. | Flutter · Node.js · PostgreSQL | [Web](https://maskanapp.vercel.app) · [Play](https://play.google.com/store/apps/details?id=com.maskanapp) |
-| 🎓 | **iLearn** | Learning platform with VR modules. Graduation project, Grade A. | Flutter · WebVR · Firebase | [Web](https://ilearnapp.vercel.app) |
+---
 
-<details>
-<summary><b>➕ More apps</b> (full gallery on the <a href="https://krakenapps.vercel.app">portfolio dashboard</a>)</summary>
-<br/>
+### 🚀 Featured Systems
 
-[Khawatm](https://play.google.com/store/apps/details?id=com.khawatm) · [Shaheber](https://shaheber.com) · [Inflato](https://play.google.com/store/apps/details?id=com.inflato.app) · [Taqawim](https://play.google.com/store/apps/details?id=com.taqawimapp) · [Halal Player](https://play.google.com/store/apps/details?id=com.halalplayer) · [Moslsleeko](https://play.google.com/store/apps/details?id=com.moslsleeko) · Hayatk · SadahMadah
+#### 🚇 1. Mr.Road — Multimodal Transit Platform
+<img src="https://img.shields.io/badge/Role-Co--Founder_%26_CTO-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Apr_2024-Present-555?style=flat-square" /> <img src="https://img.shields.io/badge/Google_Play-4.8★-3DDC84?style=flat-square&logo=googleplay&logoColor=white" />
+
+> **Stack:** Flutter, Dart, BLoC, Clean Architecture, WebSockets/SSE, Firebase, Google Maps, GitHub Actions, Fastlane
+
+- **Product**: live app that plans trips across metro, rail, LRT, BRT, buses and trams, plus EV charging and fuel stations.
+- **Architecture**: Flutter client with Clean Architecture and BLoC; WebSocket/SSE pipelines for trip sessions, driver matching and live geolocation.
+- **Data**: 89 Cairo Metro stations, 505 Greater Cairo bus lines, railways, LRT, BRT, the Alexandria tram, 145 EV charging and 93 fuel stations.
+- **Payments**: payment flows with webhook reconciliation and idempotent retries.
+- **Delivery**: automated releases with GitHub Actions and Fastlane (40% shorter release cycle), 70%+ test coverage, 30% faster startup.
+- **Links**: [Website](https://mrroadapp.com) · [App Store](https://apps.apple.com/us/app/mr-road/id6740568833) · [Google Play](https://play.google.com/store/apps/details?id=com.mr_road_app_v3)
+
+<a href="https://apps.apple.com/us/app/mr-road/id6740568833"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.mr_road_app_v3"><img src="https://img.shields.io/badge/Google_Play-Get_it-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+
+---
+
+#### ⚡ 2. DeepStream — Open-Source AI Inference Platform
+<img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Sep_2025-Present-555?style=flat-square" />
+
+> **Stack:** Go, Rust, Python, Kafka, Redis, PostgreSQL, ClickHouse, Docker, Kubernetes, Terraform, Flutter, React
+
+- Designed a low-latency, fault-tolerant platform for AI inference on live video and audio streams.
+- Designed Kafka and Redis Streams ingestion behind Go gateways with rate limiting, circuit breakers and failover.
+- Implemented a Rust inference runtime with dynamic batching and GPU-to-CPU fallback; built Flutter SDKs and React dashboards.
+- **Links**: [GitHub](https://github.com/ahmedfawzyjr/Deep-Stream)
+
+---
+
+#### 🐧 3. Halal OS — Privacy-First Linux OS *(in development)*
+<img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Jun_2026-Present-555?style=flat-square" />
+
+> **Stack:** Rust, Go, Python, Debian, Wayland, gRPC, Docker, Kubernetes, Ollama
+
+- Designing an open-source, privacy-first Debian-based Linux OS with on-device AI content filtering (Ollama), Rust and Go system services and gRPC APIs.
+- Built a public prototype and demo; companion apps are in progress.
+- **Links**: [GitHub](https://github.com/ahmedfawzyjr/Halal-OS) · [Live demo](https://halalosdemo.vercel.app)
+
+---
+
+#### 📦 4. Xtmarts — E-Commerce & Delivery Platform
+<img src="https://img.shields.io/badge/Jun_2025-Present-555?style=flat-square" />
+
+> **Stack:** Flutter, BLoC, REST APIs, Firebase
+
+- Shipped a multi-vendor marketplace on iOS and Android with real-time order tracking, a merchant dashboard and multi-role authentication.
+- **Links**: [App Store](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Google Play](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz)
+
+---
+
+#### 🎓 5. iLearn — Graduation Project (Grade A)
+> **Stack:** Flutter, VR, REST APIs
+
+- Flutter and VR learning platform with full REST API integration, awarded **Grade A** at Future Academy.
+- **Links**: [Live](https://ilearnapp.vercel.app/)
+
+---
+
+### 📂 Apps I Shipped (15+)
+
+<details open>
+<summary><strong>👇 Click to collapse / expand the full list</strong></summary>
+
+<br />
+
+| # | App | What it does | Links |
+| :-: | :--- | :--- | :--- |
+| 1 | **Mr.Road** | Multimodal transit planner for Egypt. | [Web](https://mrroadapp.com) · [iOS](https://apps.apple.com/us/app/mr-road/id6740568833) · [Android](https://play.google.com/store/apps/details?id=com.mr_road_app_v3) |
+| 2 | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | [iOS](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Android](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) |
+| 3 | **Khawatm** | AR ring try-on with camera-based finger sizing. | [Web](https://khawatm.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.khawatm) |
+| 4 | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | [Android](https://play.google.com/store/apps/details?id=com.echo.connect.offline) |
+| 5 | **Halal Player** | Media player with on-device AI content filtering. | [Android](https://play.google.com/store/apps/details?id=com.halalplayer) |
+| 6 | **Shaheber** | Pet adoption and vet care marketplace in Egypt. | [Web](https://shaheber.com/) · [Android](https://play.google.com/store/apps/details?id=com.shaheber) |
+| 7 | **Maskan** | Shared-living app: bill splitting, InstaPay tracking, chores. | [Web](https://maskanapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.maskanapp) |
+| 8 | **Inflato** | Inflation and purchasing-power calculator for 150+ countries. | [Web](https://inflatoapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.inflato.app) |
+| 9 | **Taqawim** | Hijri and Gregorian calendar converter. | [Web](https://taqawim.vercel.app/en) · [Android](https://play.google.com/store/apps/details?id=com.taqawimapp) |
+| 10 | **Moslsleeko** | Arabic audio drama and radio streaming with offline caching. | [Web](https://moslsleeko.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.moslsleeko) |
+| 11 | **Dot Dash** | Morse code trainer with real-time feedback. | [Web](https://dotdashapp.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.dotdash) |
+| 12 | **Giga Man** | Retro 2D platformer with custom physics and boss fights. | [Web](https://gigaman.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.gigaman) |
+| 13 | **Neon Runner** | Cyberpunk endless runner with procedural obstacles. | [Web](https://playnoenrunner.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.neonrunner.game.official) |
+| 14 | **Cairo Rush (ZA7MA)** | Traffic-routing survival strategy game set in Cairo. | [Web](https://cairorush.vercel.app/) |
+| 15 | **Hayatk** | 4,160-week life calendar with habit tracking and journaling. | [Web](https://hayatk.vercel.app/) |
+| 16 | **SadahMadah** | Open-source hub for Egyptian developers to co-build projects. | [Web](https://sadahmadah.vercel.app/) |
+
+<br />
+
+> 🌐 **More on my web portfolio:** [ahmed-fawzy.vercel.app](https://ahmed-fawzy.vercel.app)
 
 </details>
 
-## 🎮 Games I Built
+---
 
-<div align="center">
-
-| 🏎️ Cairo Rush | 🌆 Neon Runner | ⚫ Dot Dash | 💪 Giga Man |
-|:---:|:---:|:---:|:---:|
-| Street racing through Cairo | Synthwave endless runner | Minimal reflex arcade | Fitness-themed arcade |
-| [Portfolio](https://krakenapps.vercel.app) | [Play](https://play.google.com/store/apps/details?id=com.neonrunner.game.official) | [Play](https://play.google.com/store/apps/details?id=com.dotdash) | [Play](https://play.google.com/store/apps/details?id=com.gigaman) |
-
-</div>
-
-## 🧠 Problem Solving
+### 💼 Professional Experience
 
 <table>
 <tr>
-<td width="55%" align="center">
-  <img src="https://leetcard.jacoblin.cool/ahmedfawzyjr?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" />
-</td>
-<td width="45%" valign="middle">
-
-**2,730 problems solved** on [LeetCode](https://leetcode.com/u/ahmedfawzyjr)
-
-| Difficulty | Solved |
-|:---|---:|
-| 🟢 Easy | 841 |
-| 🟡 Medium | 1,101 |
-| 🔴 Hard | 788 |
-
-Also on [HackerRank](https://www.hackerrank.com/ahmedfawzyjr) (R and SQL certified).
-
-</td>
+<td width="140" align="center"><img src="https://img.shields.io/badge/Apr_2024-Present-004E92?style=for-the-badge" /></td>
+<td><strong>Co-Founder & CTO (Lead Flutter Engineer) — Mr.Road</strong> · Cairo<br />
+Architected and shipped Mr.Road in Flutter from zero to App Store and Google Play in 9 months. Real-time WebSocket/SSE pipelines, payment flows, automated releases (40% shorter release cycle), 70%+ test coverage, 30% faster startup. Led code reviews with backend, QA and design in Agile/Scrum. Represented Mr.Road at the Shell Intilaaqah Egypt Annual Award 2024.</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Aug_2023-Aug_2024-555?style=for-the-badge" /></td>
+<td><strong>Data Center & Network Engineer (Military Service) — Microfilm & Documentation Center</strong> · Cairo<br />
+Managed VMware vCenter and vSAN, provisioned VMs, applied security hardening and access control. Configured firewalls, routers and switches, maintained Windows Server environments and resolved hardware and network incidents.</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Dec_2022-Apr_2023-555?style=for-the-badge" /></td>
+<td><strong>UI/UX Instructor (Contract) — GOMYCODE</strong> · Cairo<br />
+Taught UI/UX principles, user research, wireframing and prototyping; guided learners from idea to final prototype.</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Jun_2022-Oct_2022-555?style=for-the-badge" /></td>
+<td><strong>Flutter Developer — Algoriza</strong> · Remote<br />
+Built Flutter features integrating REST APIs with BLoC in an Agile/Scrum team; wrote unit and widget tests.</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Aug_2020-Jul_2021-555?style=for-the-badge" /></td>
+<td><strong>Core Team Member — Google Developer Student Clubs, Future Academy</strong><br />
+Organized Flutter, Data Science and AI workshops for 200+ students.</td>
 </tr>
 </table>
 
-## 📊 GitHub Stats
+---
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmedfawzyjr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedfawzyjr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&langs_count=8" />
-</p>
+### 🏢 Infrastructure Background
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedfawzyjr&theme=tokyonight&hide_border=true&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=00D9FF&background=0D1117&dates=ffffff" width="80%" />
-</p>
+A differentiator in my engineering approach is first-hand experience running enterprise infrastructure during my service at the **Microfilm & Documentation Center**:
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedfawzyjr&theme=tokyonight&hide_border=true&area=true&color=00D9FF&line=00D9FF&point=FF6B35&bg_color=0D1117" width="98%" />
-</p>
+- **Virtualization & Storage**: VMware vCenter and vSAN administration, VM provisioning, security hardening and access control.
+- **Networking**: firewalls, routers and switches configuration and incident resolution.
+- **Server Administration**: Windows Server environments and hardware troubleshooting.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ahmedfawzyjr&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
-</p>
+> **Takeaway:** I understand software from the UI layer down to hypervisors and network packets, which helps when designing reliable backends and deployments.
 
-## 📜 Certifications
+---
+
+### 🧠 Problem Solving
 
 <div align="center">
-
-<a href="https://coursera.org/share/a0bca87f5ffb348c8f2c56dff17e4daf"><img src="https://img.shields.io/badge/IBM-Full%20Stack%20Developer-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" /></a>
-<a href="https://coursera.org/share/e906dcaaffd9b76602c51fb17beae387"><img src="https://img.shields.io/badge/IBM-DevOps%20%26%20SE-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" /></a>
-<a href="https://coursera.org/share/3077a31f547b30fd20eafec833d6f2d8"><img src="https://img.shields.io/badge/IBM-AI%20Developer-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" /></a>
-<a href="https://coursera.org/share/ec21eefa06978d063249e691d9390107"><img src="https://img.shields.io/badge/IBM-Product%20Manager-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" /></a>
-<br/>
-<a href="https://coursera.org/share/052718f6494ed3b0d1badc544bf1201f"><img src="https://img.shields.io/badge/Google-UX%20Design-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
-<a href="https://coursera.org/share/4893f8900a3291da6415cdef382963dd"><img src="https://img.shields.io/badge/Google-Project%20Management-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
-<a href="https://drive.google.com/drive/folders/1kvJhnMO2_x_GBxUWGMGcz504i2bAJiCE"><img src="https://img.shields.io/badge/Udacity%20%C2%B7%20Microsoft%20%C2%B7%20EF%20SET-All%20certificates-02B3E4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
-
+  <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://leetcard.jacoblin.cool/ahmedfawzyjr?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="80%" /></a>
+  <br /><br />
+  <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://img.shields.io/badge/LeetCode-ahmedfawzyjr-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.hackerrank.com/ahmedfawzyjr"><img src="https://img.shields.io/badge/HackerRank-ahmedfawzyjr-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
 </div>
 
-## ♟️ Beyond Code
+- **2,730 problems solved on LeetCode**, Top 750 globally.
+- Focus areas: graphs, dynamic programming, trees, backtracking, heaps and system design.
+
+---
+
+### 📜 Education & Certifications
+
+#### 🎓 Education
+- **Bachelor of Computer Science** — Future Academy (Higher Future Institute for Specialized Technological Studies), 2018 – 2022. Graduation project *iLearn*: **Grade A**.
+
+#### 🎖️ Certifications
+
+<table>
+<tr>
+<td width="130" align="center"><img src="https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white" /></td>
+<td>
+<a href="https://www.credly.com/badges/1c0bc4ee-9ca9-450e-a722-297fb5400b3e/public_url">AI Engineering</a> ·
+<a href="https://coursera.org/share/3077a31f547b30fd20eafec833d6f2d8">AI Developer</a> ·
+<a href="https://coursera.org/share/a0bca87f5ffb348c8f2c56dff17e4daf">Full Stack Software Developer</a> ·
+<a href="https://coursera.org/share/e906dcaaffd9b76602c51fb17beae387">DevOps and Software Engineering</a> ·
+<a href="https://coursera.org/share/ec21eefa06978d063249e691d9390107">Product Manager</a><br />
+<a href="https://www.credly.com/badges/44f32243-47b5-4fdc-ab99-ea0da5fbe63f/public_url">Generative AI Engineering with Transformers &amp; LLMs</a> ·
+<a href="https://www.credly.com/badges/56c75ee0-aec9-4c1e-8b1a-7045b43e67b9/public_url">AI Agents Using RAG and LangChain</a>
+</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white" /></td>
+<td>
+<a href="https://coursera.org/share/052718f6494ed3b0d1badc544bf1201f">UX Design</a> ·
+<a href="https://coursera.org/share/4893f8900a3291da6415cdef382963dd">Project Management</a>
+</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Udacity-02B3E4?style=for-the-badge&logo=udacity&logoColor=white" /></td>
+<td>Advanced User Experience Design Nanodegree (2022)</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Microsoft-5E5E5E?style=for-the-badge" /></td>
+<td>MTA Software Development Fundamentals (2019)</td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/EF_SET-C1_English-E30613?style=for-the-badge" /></td>
+<td>English C1 (EF SET)</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://www.credly.com/users/ahmadfawzyjr"><img src="https://img.shields.io/badge/Credly-All_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" /></a>
+  <a href="https://drive.google.com/drive/folders/1kvJhnMO2_x_GBxUWGMGcz504i2bAJiCE"><img src="https://img.shields.io/badge/Google_Drive-Certificates-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+</p>
+
+---
+
+### 📈 GitHub Stats & Activity
 
 <div align="center">
-
-| ♟️ Chess | 🧊 Rubik's Cube | 🦢 Origami | 📻 Morse Code | 🗂️ Zettelkasten | 📚 Reading |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Play me on [Chess.com](https://www.chess.com/member/ahmedfawzyjr) | Speedcubing | Modular folding | `-.-. --- -.. .` | Obsidian notes | System design, sci-fi |
-
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmedfawzyjr&show_icons=true&theme=dark&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF&border_color=30363D" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedfawzyjr&layout=compact&theme=dark&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&border_color=30363D" alt="Top Languages" height="165" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=ahmedfawzyjr&theme=dark&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&border=30363D" alt="GitHub Streak" height="165" />
+  <br /><br />
 </div>
 
-### 🎲 Random dev joke and quote (change on every refresh)
+---
+
+### ♟️ Beyond Code
+
+| ♟️ Chess | 🧊 Rubik's Cube | 🦢 Origami | 📻 Morse Code |
+| :---: | :---: | :---: | :---: |
+| [Play me on Chess.com](https://www.chess.com/member/ahmedfawzyjr) | Pattern recognition and algorithms | Modular folding | `-.-. --- -.. .` (see [Dot Dash](https://dotdashapp.vercel.app/)) |
+
+<p align="center">
+  <a href="https://www.chess.com/member/ahmedfawzyjr"><img src="https://img.shields.io/badge/Chess.com-Challenge_me-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" /></a>
+</p>
 
 <p align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random dev joke" />
-</p>
-
-<p align="center">
+  <br />
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random quote" />
 </p>
 
-## 🤝 Let's Connect
+---
 
-<p align="center">
-  <a href="https://linkedin.com/in/ahmedfawzyjr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://ahmed-fawzy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
-  <a href="mailto:ahmedfawzyjrbusiness@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.credly.com/users/ahmadfawzyjr"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/ahmedfawzyjr"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-</p>
+### 📬 Connect & Collaborate
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:004e92,100:000428&height=120&section=footer" width="100%" />
-</p>
+I'm open to **Senior Software Engineer, Senior Flutter / Mobile and real-time systems roles**, remote worldwide or with relocation in Europe.
+
+<div align="center">
+  <br />
+  <a href="https://ahmed-fawzy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ahmed--fawzy.vercel.app-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ahmedfawzyjr"><img src="https://img.shields.io/badge/LinkedIn-ahmedfawzyjr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://github.com/ahmedfawzyjr"><img src="https://img.shields.io/badge/GitHub-ahmedfawzyjr-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
+  <a href="mailto:ahmedfawzyjrbusiness@gmail.com"><img src="https://img.shields.io/badge/Email-ahmedfawzyjrbusiness%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+  <br />
+  <a href="https://leetcode.com/u/ahmedfawzyjr"><img src="https://img.shields.io/badge/LeetCode-ahmedfawzyjr-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/ahmedfawzyjr"><img src="https://img.shields.io/badge/HackerRank-ahmedfawzyjr-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0D1117" alt="HackerRank" /></a>
+  <a href="https://www.credly.com/users/ahmadfawzyjr"><img src="https://img.shields.io/badge/Credly-ahmadfawzyjr-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0D1117" alt="Credly" /></a>
+  <a href="https://www.chess.com/member/ahmedfawzyjr"><img src="https://img.shields.io/badge/Chess.com-ahmedfawzyjr-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white&labelColor=0D1117" alt="Chess.com" /></a>
+  <br /><br />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:004e92,100:000428&height=110&section=footer" width="100%" alt="" />
+
+<div align="center">
+  <sub>Built with curiosity and engineering discipline · © Ahmed Fawzy · Cairo, Egypt</sub>
+</div>
