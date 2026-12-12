@@ -36,7 +36,7 @@
 ### 📊 Quick Profile Metrics
 
 <table width="100%">
-<tr><th width="30%" align="left">Metric</th><th width="70%" align="left">Detail & Engineering Context<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="30%" align="left">Metric</th><th width="70%" align="left">Detail & Engineering Context<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="30%" align="left" valign="top"><b>4+ Years Experience</b></td><td width="70%" align="left" valign="top">Production mobile engineering with Flutter, plus real-time backends (Go/Rust/Node) and cloud infrastructure on independent projects.</td></tr>
 <tr><td width="30%" align="left" valign="top"><b>15+ Apps Shipped</b></td><td width="70%" align="left" valign="top">Android, iOS and web apps live on the App Store, Google Play and the web. Full list below.</td></tr>
 <tr><td width="30%" align="left" valign="top"><b>0 → Launch in 9 Months</b></td><td width="70%" align="left" valign="top">Co-founded <b>Mr.Road</b>, a multimodal transit platform. <b>4.8★ on Google Play</b>.</td></tr>
@@ -62,7 +62,7 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 </td>
 <td width="38%" align="center" valign="middle">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 </table>
 
@@ -71,7 +71,7 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 ### 🔭 What I'm Up To
 
 <table width="100%">
-<tr><th width="25%" align="left">🔨 Building</th><th width="25%" align="left">📚 Learning</th><th width="25%" align="left">🌱 Exploring</th><th width="25%" align="left">💼 Looking for<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="25%" align="left">🔨 Building</th><th width="25%" align="left">📚 Learning</th><th width="25%" align="left">🌱 Exploring</th><th width="25%" align="left">💼 Looking for<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="25%" align="left" valign="top">Scaling <b>Mr.Road</b> across Egypt's transit network</td><td width="25%" align="left" valign="top">Go and Rust for backend services</td><td width="25%" align="left" valign="top">On-device AI and local LLMs with Ollama</td><td width="25%" align="left" valign="top">Senior Software Engineer / Senior Flutter roles</td></tr>
 <tr><td width="25%" align="left" valign="top"><b>Xtmarts</b> marketplace</td><td width="25%" align="left" valign="top">Kafka and Kubernetes in practice</td><td width="25%" align="left" valign="top"><b>Halal OS</b>: privacy-first Linux with on-device AI</td><td width="25%" align="left" valign="top">Remote worldwide or relocation in Europe</td></tr>
 </table>
@@ -85,7 +85,7 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 <td align="center" width="25%"><h3>4.8★</h3><sub>Mr.Road on Google Play</sub></td>
 <td align="center" width="25%"><h3>9 months</h3><sub>Idea to App Store and Google Play</sub></td>
 <td align="center" width="25%"><h3>Top 750</h3><sub>LeetCode, 2,730 solved</sub></td>
-<td align="center" width="25%"><h3>Shell 2024</h3><sub>Intilaaqah Egypt Annual Award</sub><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<td align="center" width="25%"><h3>Shell 2024</h3><sub>Intilaaqah Egypt Annual Award</sub><img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 <tr>
 <td align="center"><h3>15+</h3><sub>Apps shipped</sub></td>
@@ -148,7 +148,7 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 </p>
 
 <table width="100%">
-<tr><td><b>Mobile</b></td><td>Flutter · Dart · BLoC · Riverpod · GetX · Firebase · Google Maps<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td></tr>
+<tr><td><b>Mobile</b></td><td>Flutter · Dart · BLoC · Riverpod · GetX · Firebase · Google Maps<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td></tr>
 <tr><td><b>Real-Time / Backend</b></td><td>Go · Rust · Node.js · Python · TypeScript · WebSockets · SSE · gRPC · Kafka · Redis</td></tr>
 <tr><td><b>Data</b></td><td>PostgreSQL · MongoDB · ClickHouse · MSSQL · SQLite</td></tr>
 <tr><td><b>Cloud & Tools</b></td><td>Docker · Kubernetes · Terraform · Linux · GitHub Actions · Fastlane · Prometheus · Grafana</td></tr>
@@ -165,7 +165,7 @@ I care about code that is maintainable, tested and shipped on a repeatable pipel
 #### 1. Mr.Road — Multimodal Transit Platform
 <img src="https://img.shields.io/badge/Role-Co--Founder_%26_CTO-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Apr_2024-Present-555?style=flat-square" /> <img src="https://img.shields.io/badge/Google_Play-4.8★-3DDC84?style=flat-square&logo=googleplay&logoColor=white" />
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 </table>
 
@@ -206,7 +206,7 @@ flowchart LR
 #### 2. Halal OS — Privacy-First Linux OS *(in development)*
 <img src="https://img.shields.io/badge/Role-Founder_%26_Architect-004E92?style=flat-square" /> <img src="https://img.shields.io/badge/Jun_2026-Present-555?style=flat-square" />
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 </table>
 
@@ -228,7 +228,7 @@ flowchart LR
 #### 3. Xtmarts — E-Commerce & Delivery Platform
 <img src="https://img.shields.io/badge/Jun_2025-Present-555?style=flat-square" />
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 </table>
 
@@ -249,7 +249,7 @@ flowchart LR
 #### 4. iLearn — Graduation Project (Grade A)
 Flutter and VR learning platform with full REST API integration, awarded **Grade A** at Future Academy. &nbsp; <a href="https://ilearnapp.vercel.app/"><img src="https://img.shields.io/badge/Live-ilearnapp-00D9FF?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 </table>
 
@@ -264,14 +264,14 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 
 #### 🚀 Production Platforms
 <table width="100%">
-<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/GD4tFvIvuXEhS1UQlNXaNBHObQHY4LVCg6lptzQFlAdRUcQjX1Uh54mgeDiwCv3Exy7KXDONe21Yzs-SDrcTFw=s96" width="44" height="44" alt="mrroad" /></td><td valign="middle"><b>Mr.Road</b><br /><sub>Multimodal transit planner for Egypt. 4.8★ on Google Play.</sub></td><td width="260" valign="middle"><a href="https://apps.apple.com/us/app/mr-road/id6740568833"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App_Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.mr_road_app_v3"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://mrroadapp.com"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRZBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="44" height="44" alt="xt" /></td><td valign="middle"><b>Xtmarts</b><br /><sub>Multi-vendor e-commerce and delivery marketplace.</sub></td><td width="260" valign="middle"><a href="https://apps.apple.com/eg/app/xtmarts/id6743351059"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App_Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a></td></tr>
 </table>
 
 #### 📱 Consumer Apps
 <table width="100%">
-<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/gVfbGmiUU5TIrr471YkyUwiooxmyPQICG4CDk9aHZD_8pO2oNkICsaMPqhgTzrIzzQFydd3YtiO9LF8gPH-x=s96" width="44" height="44" alt="shaheber" /></td><td valign="middle"><b>Shaheber</b><br /><sub>Pet adoption and vet care marketplace in Egypt.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.shaheber"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://shaheber.com/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/Hlv-zjXfF9m3wgP48W6pO8Rz9TRwsC3WUwtLKnH5qZU-l-JvmxPjdj0KUy_vAgp5Lno1OkZ7VSCXSafZ7Sn_QA=s96" width="44" height="44" alt="maskan" /></td><td valign="middle"><b>Maskan</b><br /><sub>Shared-living app: bill splitting, InstaPay tracking, chores.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.maskanapp"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://maskanapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/TMehS4wDhRxXPtk8sP31mjaouE5nOnhmTskaAp53N6UXsomqLnnUN9n0Cgvprr03K6OprUTs4SNBgmi_i83l6Q=s96" width="44" height="44" alt="khawatm" /></td><td valign="middle"><b>Khawatm</b><br /><sub>AR ring try-on with camera-based finger sizing.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.khawatm"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://khawatm.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
@@ -283,7 +283,7 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 
 #### 🔐 Systems & Tools
 <table width="100%">
-<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/oamZfgVBnkRpG5xtphmPjrqcLSgYjOK7avGOn5fJ4tFWvVzfySexSFOLASikoXtO3rLf6aUy7R1Hx7VUa5Au=s96" width="44" height="44" alt="echo" /></td><td valign="middle"><b>Echo</b><br /><sub>Offline messenger with encrypted chat over Bluetooth mesh.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.echo.connect.offline"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/5GSQ9o0OVN-uXX0e0JIECLUrL4dinn0VPq9sg-6vsiueM95McJ7UrckvZcWf3wQe3yfkdbOPSh3olmtotoDw=s96" width="44" height="44" alt="player" /></td><td valign="middle"><b>Halal Player</b><br /><sub>Media player with on-device AI content filtering.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.halalplayer"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/KDUALvX08i9wrHudINSEUUxveUPOD_wV-kZoJlA1VlYPNjCgW0ILiyKCUhDiQECiUnGArbBV6YNBFg--v3nztZs=s96" width="44" height="44" alt="dotdash" /></td><td valign="middle"><b>Dot Dash</b><br /><sub>Morse code trainer with real-time feedback.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.dotdash"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://dotdashapp.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
@@ -292,7 +292,7 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 
 #### 🎮 Games
 <table width="100%">
-<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="72" align="center">&nbsp;</th><th align="left">App</th><th width="260" align="left">Get it<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/3gg2TqRF8mJKJPwc7BIIkuiCaU1Ku6JpWel8a_fMBC6vLVlYLXUKxK5k0ERjNJqL_i6IY4vDUvcT0nmIQbClIzI=s96" width="44" height="44" alt="giga" /></td><td valign="middle"><b>Giga Man</b><br /><sub>Retro 2D platformer with custom physics and boss fights.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.gigaman"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://gigaman.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://play-lh.googleusercontent.com/RBM508WUdkG2yf_w_GbfVqcBKx5UrdWijBvqVSOQ8LgspEPK0hXw4VGo34Z0o0TK24JUWldn6GyryLck4zbfEw=s96" width="44" height="44" alt="neon" /></td><td valign="middle"><b>Neon Runner</b><br /><sub>Cyberpunk endless runner with procedural obstacles.</sub></td><td width="260" valign="middle"><a href="https://play.google.com/store/apps/details?id=com.neonrunner.game.official"><img src="https://img.shields.io/badge/Google_Play-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Google_Play" /></a> <a href="https://playnoenrunner.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
 <tr><td width="72" align="center" valign="middle"><img src="https://cairorush.vercel.app/logo.svg" width="44" height="44" alt="Cairo Rush" /></td><td valign="middle"><b>Cairo Rush (ZA7MA)</b><br /><sub>Traffic-routing survival strategy game set in Cairo.</sub></td><td width="260" valign="middle"><a href="https://cairorush.vercel.app/"><img src="https://img.shields.io/badge/Web-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" /></a></td></tr>
@@ -311,7 +311,7 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 <tr>
 <td width="140" align="center"><img src="https://img.shields.io/badge/Apr_2024-Present-004E92?style=for-the-badge" /></td>
 <td><strong>Co-Founder & CTO (Lead Flutter Engineer) — Mr.Road</strong> · Cairo<br />
-Architected and shipped Mr.Road in Flutter from zero to App Store and Google Play in 9 months. Real-time WebSocket/SSE pipelines, payment flows, automated releases (40% shorter release cycle), 70%+ test coverage, 30% faster startup. Led code reviews with backend, QA and design in Agile/Scrum. Represented Mr.Road at the Shell Intilaaqah Egypt Annual Award 2024.<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+Architected and shipped Mr.Road in Flutter from zero to App Store and Google Play in 9 months. Real-time WebSocket/SSE pipelines, payment flows, automated releases (40% shorter release cycle), 70%+ test coverage, 30% faster startup. Led code reviews with backend, QA and design in Agile/Scrum. Represented Mr.Road at the Shell Intilaaqah Egypt Annual Award 2024.<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/Aug_2023-Aug_2024-555?style=for-the-badge" /></td>
@@ -399,7 +399,7 @@ A differentiator in my engineering approach is first-hand experience running ent
 <a href="https://coursera.org/share/ec21eefa06978d063249e691d9390107">Product Manager</a><br />
 <a href="https://www.credly.com/badges/44f32243-47b5-4fdc-ab99-ea0da5fbe63f/public_url">Generative AI Engineering with Transformers &amp; LLMs</a> ·
 <a href="https://www.credly.com/badges/56c75ee0-aec9-4c1e-8b1a-7045b43e67b9/public_url">AI Agents Using RAG and LangChain</a>
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white" /></td>
@@ -457,7 +457,7 @@ A differentiator in my engineering approach is first-hand experience running ent
 <tr>
 <td align="center"><img src="https://api.memegen.link/images/drake/Debugging_with_print_statements/Writing_the_test_first.png?width=230" width="230" alt="Drake meme" /></td>
 <td align="center"><img src="https://api.memegen.link/images/fine/Production_is_down/This_is_fine.png?width=230" width="230" alt="This is fine meme" /></td>
-<td align="center"><img src="https://api.memegen.link/images/buzz/Widgets/Widgets_everywhere.png?width=230" width="230" alt="Widgets everywhere meme" /><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></td>
+<td align="center"><img src="https://api.memegen.link/images/buzz/Widgets/Widgets_everywhere.png?width=230" width="230" alt="Widgets everywhere meme" /><img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></td>
 </tr>
 <tr>
 <td align="center"><img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="230" alt="Typing" /></td>
@@ -474,7 +474,7 @@ A differentiator in my engineering approach is first-hand experience running ent
 ### ♟️ Beyond Code
 
 <table width="100%">
-<tr><th width="25%" align="center">♟️ Chess</th><th width="25%" align="center">🧊 Rubik's Cube</th><th width="25%" align="center">🦢 Origami</th><th width="25%" align="center">📻 Morse Code<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Transparent.gif" width="1000" height="1" alt="" /></th></tr>
+<tr><th width="25%" align="center">♟️ Chess</th><th width="25%" align="center">🧊 Rubik's Cube</th><th width="25%" align="center">🦢 Origami</th><th width="25%" align="center">📻 Morse Code<img src="https://raw.githubusercontent.com/ahmedfawzyjr/ahmedfawzyjr/main/assets/spacer.svg" width="1000" height="1" alt="" /></th></tr>
 <tr><td width="25%" align="center" valign="top"><a href="https://www.chess.com/member/ahmedfawzyjr">Play me on Chess.com</a></td><td width="25%" align="center" valign="top">Pattern recognition and algorithms</td><td width="25%" align="center" valign="top">Modular folding</td><td width="25%" align="center" valign="top"><code>-.-. --- -.. .</code> (see <a href="https://dotdashapp.vercel.app/">Dot Dash</a>)</td></tr>
 </table>
 
