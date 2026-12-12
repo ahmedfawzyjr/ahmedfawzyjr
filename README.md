@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Branding -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=190&section=header&text=AHMED%20FAWZY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Ahmed Fawzy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:00D9FF&height=190&section=header&text=AHMED%20FAWZY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Flutter%20%26%20Real-Time%20Systems&descAlignY=60&descSize=20" width="100%" alt="Ahmed Fawzy" />
 
   <a href="https://github.com/ahmedfawzyjr">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Senior+Software+Engineer+%C2%B7+Flutter+%26+Real-Time+Systems;15%2B+Apps+Shipped+to+App+Store+%26+Google+Play;Mr.Road%3A+0+%E2%86%92+Launch+in+9+Months+(4.8%E2%98%85+on+Google+Play);Top+750+on+LeetCode+%C2%B7+2%2C730+Solved" alt="Typing SVG" />
@@ -242,7 +242,7 @@ flowchart LR
 
 <table>
 <tr>
-<td width="90" align="center"><img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="72" height="72" alt="xt" /></td>
+<td width="90" align="center"><img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRZBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="72" height="72" alt="xt" /></td>
 <td>
 
 #### 4. Xtmarts — E-Commerce & Delivery Platform
@@ -285,7 +285,7 @@ Flutter and VR learning platform with full REST API integration, awarded **Grade
 | | App | What it does | Links |
 | :-: | :--- | :--- | :--- |
 | <img src="https://play-lh.googleusercontent.com/GD4tFvIvuXEhS1UQlNXaNBHObQHY4LVCg6lptzQFlAdRUcQjX1Uh54mgeDiwCv3Exy7KXDONe21Yzs-SDrcTFw=s96" width="40" height="40" alt="mrroad" /> | **Mr.Road** | Multimodal transit planner for Egypt. | [Web](https://mrroadapp.com) · [iOS](https://apps.apple.com/us/app/mr-road/id6740568833) · [Android](https://play.google.com/store/apps/details?id=com.mr_road_app_v3) |
-| <img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="40" height="40" alt="xt" /> | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | [iOS](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Android](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) |
+| <img src="https://play-lh.googleusercontent.com/48BrpHxeYLPUMz6GYRZBXOBNlHANFQTVcYU0HN-EcKaG01OXdPHqnM9ujWjb3EgbHBxISeTatf1rcYjtnXLWVQ=s96" width="40" height="40" alt="xt" /> | **Xtmarts** | Multi-vendor e-commerce and delivery marketplace. | [iOS](https://apps.apple.com/eg/app/xtmarts/id6743351059) · [Android](https://play.google.com/store/apps/details?id=com.xtmartsz.xtmartsz) |
 | <img src="https://play-lh.googleusercontent.com/TMehS4wDhRxXPtk8sP31mjaouE5nOnhmTskaAp53N6UXsomqLnnUN9n0Cgvprr03K6OprUTs4SNBgmi_i83l6Q=s96" width="40" height="40" alt="khawatm" /> | **Khawatm** | AR ring try-on with camera-based finger sizing. | [Web](https://khawatm.vercel.app/) · [Android](https://play.google.com/store/apps/details?id=com.khawatm) |
 | <img src="https://play-lh.googleusercontent.com/oamZfgVBnkRpG5xtphmPjrqcLSgYjOK7avGOn5fJ4tFWvVzfySexSFOLASikoXtO3rLf6aUy7R1Hx7VUa5Au=s96" width="40" height="40" alt="echo" /> | **Echo** | Offline messenger with encrypted chat over Bluetooth mesh. | [Android](https://play.google.com/store/apps/details?id=com.echo.connect.offline) |
 | <img src="https://play-lh.googleusercontent.com/5GSQ9o0OVN-uXX0e0JIECLUrL4dinn0VPq9sg-6vsiueM95McJ7UrckvZcWf3wQe3yfkdbOPSh3olmtotoDw=s96" width="40" height="40" alt="player" /> | **Halal Player** | Media player with on-device AI content filtering. | [Android](https://play.google.com/store/apps/details?id=com.halalplayer) |
@@ -448,6 +448,10 @@ A differentiator in my engineering approach is first-hand experience running ent
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedfawzyjr&layout=compact&theme=dark&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&border_color=30363D" alt="Top Languages" height="165" />
   <br />
   <img src="https://streak-stats.demolab.com?user=ahmedfawzyjr&theme=dark&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&border=30363D" alt="GitHub Streak" height="165" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedfawzyjr&bg_color=0D1117&color=00D9FF&line=004E92&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph" width="95%" />
+  <br /><br />
+  <img src="https://github-profile-trophy.vercel.app/?username=ahmedfawzyjr&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
   <br /><br />
 </div>
 
